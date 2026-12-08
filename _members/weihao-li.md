@@ -5,7 +5,8 @@ group: master
 order: 4
 description: 硕士研究生
 affiliation: Beihang University
-schools: []
+schools:
+  - "自动化学院"
 image: /images/people/李伟浩硕士.jpg
 aliases:
   - Weihao Li

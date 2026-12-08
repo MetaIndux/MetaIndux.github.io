@@ -9,7 +9,6 @@
 
 {% assign type = site.data.types[member.role] %}
 {% assign member_position = member | member_position %}
-{% assign academic_details = member | member_academic_details %}
 {% assign member_schools = member | member_schools %}
 
 <div class="portrait-wrapper">
@@ -49,10 +48,6 @@
       <span class="portrait-description">
         {{ member_position | default: type.description }}
       </span>
-    {% endif %}
-
-    {% if academic_details != '' %}
-      <span class="portrait-academics">{{ academic_details | xml_escape }}</span>
     {% endif %}
 
     {% if member.affiliation %}

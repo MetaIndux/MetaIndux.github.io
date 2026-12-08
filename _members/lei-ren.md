@@ -6,7 +6,9 @@ order: 1
 profile_content: true
 description: 二级教授 / 博士生导师
 affiliation: Beihang University
-schools: []
+schools:
+  - "自动化学院"
+  - "软件学院"
 image: /images/people/任磊教授.png
 aliases:
   - Lei Ren

@@ -5,7 +5,8 @@ group: researcher
 order: 4
 description: 助理研究员
 affiliation: Beihang University
-schools: []
+schools:
+  - "自动化学院"
 image: /images/people/董家宝助理研究员.png
 aliases:
   - Jiabao Dong
