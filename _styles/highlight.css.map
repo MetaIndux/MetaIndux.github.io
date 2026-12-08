@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":["highlight.scss"],"names":[],"mappings":"AAAA;EACE;EACA","sourcesContent":["mark {\n  background: #fef08a;\n  color: #000000;\n}\n"],"file":"highlight.css"}
+{"version":3,"sourceRoot":"","sources":["highlight.scss"],"names":[],"mappings":"AAAA;EACE;EACA;EACA;EACA","sourcesContent":["mark {\n  padding: 0 3px;\n  border-radius: 3px;\n  background: #fde047;\n  color: #0f172a;\n}\n"],"file":"highlight.css"}

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-dark="false">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大模型使用教程 | MetaIndux</title>
+<link rel="canonical" href="https://metaindux.github.io/learning/llm-guide/">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta name="description" content="用一段设备实验材料练习向大模型提问、核对回答和追问论文细节。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="大模型使用教程 | MetaIndux">
+<meta property="og:site_name" content="MetaIndux">
+<meta property="og:description" content="用一段设备实验材料练习向大模型提问、核对回答和追问论文细节。">
+<meta property="og:url" content="https://metaindux.github.io/learning/llm-guide/">
+<meta property="og:image" content="https://metaindux.github.io/images/background.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:title" content="大模型使用教程 | MetaIndux">
+<meta name="twitter:description" content="用一段设备实验材料练习向大模型提问、核对回答和追问论文细节。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://metaindux.github.io/images/background.jpg">
+
+
+<meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  
+  "@type": "WebPage",
+  "isPartOf": { "@type": "WebSite", "name": "MetaIndux", "url": "https://metaindux.github.io/" },
+  
+  "name": "大模型使用教程 | MetaIndux",
+  "description": "用一段设备实验材料练习向大模型提问、核对回答和追问论文细节。",
+  "inLanguage": "zh-CN",
+  "url": "https://metaindux.github.io/learning/llm-guide/"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" href="https://metaindux.github.io/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles (loaded asynchronously since syntax blocks are rare) -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet" media="print" onload="this.media='all'; this.onload=null;">
+<noscript>
+  <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+</noscript>
+
+<!-- single bundled stylesheet (replaces 46 separate _styles/*.css HTTP requests) -->
+<link href="/_styles/bundle.css?v=1796735771" rel="stylesheet">
+
+  <!-- third party scripts (pinned versions on jsDelivr to avoid unpkg 302 redirects) -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/mark.min.js" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/_scripts/anchors.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/dark-mode.js?v=1796735771"></script>
+
+  <script src="/_scripts/fetch-tags.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/pagination.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/search.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/site-search.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/table-wrap.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/tooltip.js?v=1796735771" defer></script>
+
+
+</head>
+
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要内容 / Skip to content</a>
+    
+
+
+<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+  <a href="/" class="home" aria-label="MetaIndux 首页">
+    <span class="logo">
+      <img src="/images/logowhite.svg" alt="MetaIndux" width="96" height="67">
+    </span>
+    <span class="brand-text">
+      <strong>MetaIndux</strong>
+      <small>北航工业大模型团队</small>
+    </span>
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="展开或收起导航菜单">
+
+  <nav aria-label="主导航">
+    <a href="/" data-tooltip="团队首页 / Home">
+      Home
+    </a>
+    
+    
+      
+        
+        
+        <a href="/research/" data-tooltip="Publications and research topics">
+          Research
+        </a>
+      
+    
+      
+        
+        
+        <a href="/learning/" data-tooltip="实验室学习手册" aria-current="page">
+          Learning
+        </a>
+      
+    
+      
+        
+        
+        <a href="/projects/" data-tooltip="Research projects and funding">
+          Projects
+        </a>
+      
+    
+      
+        
+        
+        <a href="/team/" data-tooltip="About our team">
+          Team
+        </a>
+      
+    
+      
+        
+        
+        <a href="/publish/" data-tooltip="Books and publications">
+          Publish
+        </a>
+      
+    
+      
+        
+        
+        <a href="/contact/" data-tooltip="Email, address, and admissions">
+          Contact
+        </a>
+      
+    
+  </nav>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="切换深浅色模式 / Dark mode" aria-label="切换深浅色模式">
+</header>
+
+    <main id="main-content">
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="wide">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size>wide</size>
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="learning-wiki">
+  <aside class="learning-sidebar" aria-label="学习手册大纲">
+    <p class="learning-sidebar-title">学习手册</p>
+    <nav class="learning-nav" aria-label="学习手册目录">
+      <a href="/learning/">手册简介</a>
+      
+        <a href="/learning/llm-guide/" aria-current="page">大模型使用教程</a>
+      
+        <a href="/learning/industrial-time-series/">工业时间序列</a>
+      
+        <a href="/learning/industrial-agents/">工业智能体</a>
+      
+        <a href="/learning/industrial-embodied-intelligence/">工业具身智能</a>
+      
+        <a href="/learning/physics-ai/">物理 AI</a>
+      
+        <a href="/learning/industrial-foundation-models/">工业大模型</a>
+      
+        <a href="/learning/industrial-software/">工业软件</a>
+      
+        <a href="/learning/industrial-internet/">工业互联网</a>
+      
+    </nav>
+  </aside>
+
+  <article class="learning-article" id="page-top">
+    <h1>大模型使用教程</h1>
+
+    
+    
+      <div class="learning-prose">
+        <p>第一次用大模型读论文，可以从一个实验结果入手。这个练习使用虚构的轴承实验，目标是算清加入振动信号后，寿命预测的误差减少了多少。</p>
+
+<h2 id="把材料和问题放在一起">把材料和问题放在一起</h2>
+
+<p>打开一个新对话，把下面整段文字复制到输入框并发送。</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>教学样例（虚构实验）
+我们用温度信号预测轴承的剩余寿命，在 8 个测试轴承上的平均绝对误差为 12 小时。
+加入振动信号后，在同样的 8 个轴承上，平均绝对误差降至 9 小时。
+
+请只依据这段材料回答三个问题。
+1. 两次实验改变了什么？哪些测试条件明确相同？
+2. 误差减少了多少小时？相对于原来的误差减少了百分之几？请写出算式。
+3. 这段材料能说明每个轴承的预测都有改善吗？请指出判断依据。
+</code></pre></div></div>
+
+<h2 id="对照原文检查回答">对照原文检查回答</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>要核对的内容</th>
+      <th>本例中有依据的回答</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>输入与测试对象</td>
+      <td>第一次只用温度信号，第二次加入振动信号。两次测试使用相同的 8 个轴承。</td>
+    </tr>
+    <tr>
+      <td>误差变化</td>
+      <td>平均绝对误差减少 3 小时。相对降幅为（12 − 9）÷ 12 = 25%。</td>
+    </tr>
+    <tr>
+      <td>单个轴承的表现</td>
+      <td>材料只给出了平均值。要判断每个轴承是否都有改善，还需要逐个轴承的误差。</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>读自己的论文时，可以用同样的方法核对实验表格。先找表头里的指标和单位，再确认用了哪组数据，最后自己算一次差值。</p>
+
+<h2 id="针对遗漏继续追问">针对遗漏继续追问</h2>
+
+<p>如果模型回答“每个轴承都预测得更准”，可以在同一对话中请它指出依据。</p>
+
+<blockquote>
+  <p>请引用支持“每个轴承都预测得更准”的原句。如果文中只给出了平均值，请把结论改写成这组数据能支持的一句话，并说明还需要查看哪项结果。</p>
+</blockquote>
+
+<p>最后把结论记为“在相同的 8 个测试轴承上，加入振动信号后，平均绝对误差从 12 小时降到 9 小时”。读真实论文时，在笔记旁写下表号或页码，便于回到原文核对。</p>
+
+      </div>
+    
+
+    
+    <nav class="learning-pager" aria-label="章节翻页">
+      
+        <a class="learning-pager-link learning-pager-prev" href="/learning/">
+          <small>← 上一页</small>
+          <strong>实验室学习手册</strong>
+        </a>
+      
+      
+        <a class="learning-pager-link learning-pager-next" href="/learning/industrial-time-series/">
+          <small>下一页 →</small>
+          <strong>工业时间序列</strong>
+        </a>
+      
+    </nav>
+    
+  </article>
+
+  <aside class="learning-toc" aria-label="本页目录">
+    <p class="learning-toc-title">目录</p>
+    <nav class="learning-toc-nav">
+      <a href="#page-top" data-active>大模型使用教程</a>
+    </nav>
+  </aside>
+</div>
+<script src="/learning/menu.js?v=1796735771" defer></script>
+  </section>
+
+
+    </main>
+    <button type="button" class="back-to-top" aria-label="返回页面顶部" title="返回顶部">
+      <i class="icon fa-solid fa-arrow-up"></i>
+    </button>
+    <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="footer-title" href="/">
+        <strong>MetaIndux</strong>
+        <span>北航任磊教授团队</span>
+      </a>
+      <p>北京航空航天大学 · 工业大模型、工业智能体、具身智能与智能制造</p>
+      <p class="footer-address">北京市海淀区学院路37号北京航空航天大学新主楼F座</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页 Home</a>
+      <a href="/research/">研究成果 Research</a>
+      <a href="/learning/">学习手册 Learning</a>
+      <a href="/projects/">科研项目 Projects</a>
+      <a href="/team/">团队成员 Team</a>
+      <a href="/publish/">出版物 Publish</a>
+      <a href="/contact/">联系招生 Contact</a>
+    </nav>
+
+    <div class="footer-meta">
+      <div class="footer-links">
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="mailto:metaindux@163.com" data-tooltip="Email" data-style="bare" aria-label="Email">
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://orcid.org/0000-0001-8713-9213" data-tooltip="ORCID" data-style="bare" aria-label="ORCID">
+      <i class="icon fa-brands fa-orcid"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://scholar.google.com/citations?user=BcSIgFEAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+      <i class="icon fa-brands fa-google-scholar"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://github.com/MetaIndux" data-tooltip="GitHub" data-style="bare" aria-label="GitHub">
+      <i class="icon fa-brands fa-github"></i>
+      
+    </a>
+  </div>
+
+
+        
+      </div>
+      <p class="footer-copy">
+        © 2026 MetaIndux · Beihang University
+      </p>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>

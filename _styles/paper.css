@@ -5,22 +5,31 @@
 }
 
 .paper-breadcrumb {
-  margin-bottom: 24px;
-  font-size: 1rem;
+  margin-bottom: 20px;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.paper-breadcrumb a {
+  text-decoration: none;
+  font-weight: 500;
 }
 
 .paper-heading {
   display: block;
-  padding: 0 0 24px;
+  padding: 26px 28px;
   color: var(--text);
-  background: none;
-  border-bottom: 1px solid var(--light-gray);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-top: 4px solid var(--primary);
+  border-radius: 10px;
 }
 
 .paper-heading h1 {
-  margin: 12px 0 20px;
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
-  line-height: 1.4;
+  margin: 10px 0 18px;
+  font-size: clamp(1.45rem, 2.8vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.38;
   letter-spacing: 0;
   text-align: left;
   text-transform: none;
@@ -28,33 +37,61 @@
 
 .paper-page p,
 .paper-page li {
-  font-size: 1rem;
+  color: var(--dark-gray);
+  font-size: 0.98rem;
   line-height: 1.8;
   text-align: left;
 }
 
 .paper-heading p {
-  margin: 12px 0 0;
+  margin: 10px 0 0;
 }
 
-.paper-type,
+.paper-heading .paper-type {
+  display: inline-block;
+  margin: 0;
+  padding: 2px 9px;
+  border-radius: 4px;
+  background: var(--tag-bg);
+  color: var(--primary);
+  font-family: var(--code);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.paper-authors a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.paper-authors a:hover {
+  text-decoration: underline;
+}
+
 .paper-note {
-  color: var(--gray);
+  color: var(--gray) !important;
+  font-size: 0.86rem !important;
 }
 
 .paper-doi {
+  font-family: var(--code);
+  font-size: 0.88rem !important;
   overflow-wrap: anywhere;
 }
 
 .paper-page .paper-section {
   padding: 26px 0;
-  background: none;
+  background: none !important;
   border-bottom: 1px solid var(--light-gray);
 }
 
 .paper-section h2 {
-  margin: 0 0 16px;
-  font-size: 1.35rem;
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--light-gray);
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 700;
   letter-spacing: 0;
   text-align: left;
   text-transform: none;
@@ -66,6 +103,16 @@
 
 .paper-section ul {
   padding-left: 1.25rem;
+}
+
+.paper-section li + li {
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .paper-heading {
+    padding: 20px 18px;
+  }
 }
 
 /*# sourceMappingURL=paper.css.map */

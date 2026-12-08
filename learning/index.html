@@ -25,21 +25,22 @@
 
 
 
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>实验室学习指南 · 从团队论文入门工业人工智能 | MetaIndux</title>
+<title>实验室学习手册 | MetaIndux</title>
 <link rel="canonical" href="https://metaindux.github.io/learning/">
-<link rel="icon" type="image/png" href="https://metaindux.github.io/images/icon.png">
-<link rel="apple-touch-icon" href="https://metaindux.github.io/images/icon.png">
-<meta name="description" content="从 MetaIndux 团队论文学习设备寿命预测、工业大模型、多模态时序、物理约束生成、控制智能体与工业具身智能。每个主题附阅读问题、练习与论文来源。">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta name="description" content="MetaIndux 实验室大模型使用教程与七个研究方向的学习手册。">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="实验室学习指南 · 从团队论文入门工业人工智能 | MetaIndux">
+<meta property="og:title" content="实验室学习手册 | MetaIndux">
 <meta property="og:site_name" content="MetaIndux">
-<meta property="og:description" content="从 MetaIndux 团队论文学习设备寿命预测、工业大模型、多模态时序、物理约束生成、控制智能体与工业具身智能。每个主题附阅读问题、练习与论文来源。">
+<meta property="og:description" content="MetaIndux 实验室大模型使用教程与七个研究方向的学习手册。">
 <meta property="og:url" content="https://metaindux.github.io/learning/">
 <meta property="og:image" content="https://metaindux.github.io/images/background.jpg">
 <meta property="og:locale" content="zh_CN">
-<meta name="twitter:title" content="实验室学习指南 · 从团队论文入门工业人工智能 | MetaIndux">
-<meta name="twitter:description" content="从 MetaIndux 团队论文学习设备寿命预测、工业大模型、多模态时序、物理约束生成、控制智能体与工业具身智能。每个主题附阅读问题、练习与论文来源。">
+<meta name="twitter:title" content="实验室学习手册 | MetaIndux">
+<meta name="twitter:description" content="MetaIndux 实验室大模型使用教程与七个研究方向的学习手册。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://metaindux.github.io/images/background.jpg">
 
@@ -54,8 +55,8 @@
   "@type": "WebPage",
   "isPartOf": { "@type": "WebSite", "name": "MetaIndux", "url": "https://metaindux.github.io/" },
   
-  "name": "实验室学习指南 · 从团队论文入门工业人工智能 | MetaIndux",
-  "description": "从 MetaIndux 团队论文学习设备寿命预测、工业大模型、多模态时序、物理约束生成、控制智能体与工业具身智能。每个主题附阅读问题、练习与论文来源。",
+  "name": "实验室学习手册 | MetaIndux",
+  "description": "MetaIndux 实验室大模型使用教程与七个研究方向的学习手册。",
   "inLanguage": "zh-CN",
   "url": "https://metaindux.github.io/learning/"
 }
@@ -66,7 +67,7 @@
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -75,370 +76,110 @@
   <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
 </noscript>
 
-  <!-- third party styles -->
+  <!-- third party styles (loaded asynchronously since syntax blocks are rare) -->
 <!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
-<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
-
-<!-- include all sass in styles folder -->
-
-
-  
-    <link href="/_styles/-theme.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/alert.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/all.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/anchor.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/background.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/body.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/bold.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/button.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/card.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/checkbox.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/citation.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/code.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/cols.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/contact.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/dark-toggle.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/details.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/feature.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/figure.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/float.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/font.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/footer.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/form.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/grid.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/header.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/heading.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/highlight.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/home.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/icon.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/image.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/link.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/list.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/main.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/member.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/pages.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/pagination.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/paper.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/paragraph.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/portrait.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/post-excerpt.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/post-info.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/post-nav.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/projects.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/publish.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/quote.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/research.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/rule.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/search-box.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/search-info.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/section.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/table.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/tags.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/team.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/textbox.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/tooltip.css?v=1796442551" rel="stylesheet">
-  
-
-  
-    <link href="/_styles/util.css?v=1796442551" rel="stylesheet">
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-
-<!-- include all css in styles folder -->
-
-
-
-  <!-- third party scripts -->
-<script src="https://unpkg.com/@popperjs/core@2" defer></script>
-<script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet" media="print" onload="this.media='all'; this.onload=null;">
+<noscript>
+  <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+</noscript>
+
+<!-- single bundled stylesheet (replaces 46 separate _styles/*.css HTTP requests) -->
+<link href="/_styles/bundle.css?v=1796735771" rel="stylesheet">
+
+  <!-- third party scripts (pinned versions on jsDelivr to avoid unpkg 302 redirects) -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/mark.min.js" defer></script>
 
 <!-- include all js in scripts folder -->
 
 
-  <script src="/_scripts/anchors.js?v=1796442551"></script>
+  <script src="/_scripts/anchors.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/dark-mode.js?v=1796442551"></script>
+  <script src="/_scripts/dark-mode.js?v=1796735771"></script>
 
-  <script src="/_scripts/fetch-tags.js?v=1796442551"></script>
+  <script src="/_scripts/fetch-tags.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/pagination.js?v=1796442551"></script>
+  <script src="/_scripts/pagination.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/search.js?v=1796442551"></script>
+  <script src="/_scripts/search.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/site-search.js?v=1796442551"></script>
+  <script src="/_scripts/site-search.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/table-wrap.js?v=1796442551"></script>
+  <script src="/_scripts/table-wrap.js?v=1796735771" defer></script>
 
-  <script src="/_scripts/tooltip.js?v=1796442551"></script>
+  <script src="/_scripts/tooltip.js?v=1796735771" defer></script>
 
 
 </head>
 
   <body>
+    <a class="skip-link" href="#main-content">跳至主要内容 / Skip to content</a>
     
 
 
 <header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
-  <a href="/" class="home" aria-label="Home">
+  <a href="/" class="home" aria-label="MetaIndux 首页">
     <span class="logo">
-      <img src="/images/logowhite.svg" alt="MetaIndux">
+      <img src="/images/logowhite.svg" alt="MetaIndux" width="96" height="67">
+    </span>
+    <span class="brand-text">
+      <strong>MetaIndux</strong>
+      <small>北航工业大模型团队</small>
     </span>
   </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+  <input class="nav-toggle" type="checkbox" aria-label="展开或收起导航菜单">
 
-  <nav>
+  <nav aria-label="主导航">
+    <a href="/" data-tooltip="团队首页 / Home">
+      Home
+    </a>
     
     
       
+        
+        
         <a href="/research/" data-tooltip="Publications and research topics">
           Research
         </a>
       
     
       
-        <a href="/learning/" data-tooltip="实验室学习指南 · 论文与练习">
+        
+        
+        <a href="/learning/" data-tooltip="实验室学习手册" aria-current="page">
           Learning
         </a>
       
     
       
+        
+        
         <a href="/projects/" data-tooltip="Research projects and funding">
           Projects
         </a>
       
     
       
+        
+        
         <a href="/team/" data-tooltip="About our team">
           Team
         </a>
       
     
       
+        
+        
         <a href="/publish/" data-tooltip="Books and publications">
           Publish
         </a>
       
     
       
+        
+        
         <a href="/contact/" data-tooltip="Email, address, and admissions">
           Contact
         </a>
@@ -446,10 +187,10 @@
     
   </nav>
 
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode">
+  <input type="checkbox" class="dark-toggle" data-tooltip="切换深浅色模式 / Dark mode" aria-label="切换深浅色模式">
 </header>
 
-    <main>
+    <main id="main-content">
       <!--
   modify main content of page:
   - add section breaks
@@ -466,96 +207,141 @@
   
   
 
-  <section class="background" data-size="page">
-    <div class="content-page learning-page">
-<div class="page-heading">
-  <h1>实验室学习指南 <span lang="en">Learning from our papers</span>
-</h1>
-  <p>第一次读工业人工智能论文，可以先读轴承寿命预测，看看怎样用一段振动信号估计设备还能工作多久。想了解实验室的整体研究思路，可以先读工业大模型架构，再按兴趣选读下面的专题。</p>
-</div>
+  <section class="background" data-size="wide">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size>wide</size>
+-->
 
-<ul class="learning-index" aria-label="学习主题">
-  <li><a href="#bearing-life">设备寿命预测</a></li>
-  <li><a href="#foundation-models">工业大模型架构</a></li>
-  <li><a href="#multimodal">多模态时序分析</a></li>
-  <li><a href="#physics">物理约束数据生成</a></li>
-  <li><a href="#control">控制智能体</a></li>
-  <li><a href="#embodied">工业具身智能</a></li>
+
+
+
+
+
+
+
+
+
+
+
+<div class="learning-wiki">
+  <aside class="learning-sidebar" aria-label="学习手册大纲">
+    <p class="learning-sidebar-title">学习手册</p>
+    <nav class="learning-nav" aria-label="学习手册目录">
+      <a href="/learning/" aria-current="page">手册简介</a>
+      
+        <a href="/learning/llm-guide/">大模型使用教程</a>
+      
+        <a href="/learning/industrial-time-series/">工业时间序列</a>
+      
+        <a href="/learning/industrial-agents/">工业智能体</a>
+      
+        <a href="/learning/industrial-embodied-intelligence/">工业具身智能</a>
+      
+        <a href="/learning/physics-ai/">物理 AI</a>
+      
+        <a href="/learning/industrial-foundation-models/">工业大模型</a>
+      
+        <a href="/learning/industrial-software/">工业软件</a>
+      
+        <a href="/learning/industrial-internet/">工业互联网</a>
+      
+    </nav>
+  </aside>
+
+  <article class="learning-article" id="page-top">
+    <h1>实验室学习手册</h1>
+
+    
+    
+      <div class="learning-prose">
+        <p>本手册汇总 MetaIndux 实验室的科研入门实践指南与各研究方向学习资料。可从左侧大纲直接切换章节。</p>
+
+<h2 id="入门教程">入门教程</h2>
+
+<blockquote>
+  <p>用一段虚构的轴承实验记录练习向大模型提问，核对它算出的误差，再追问结论的判断依据。</p>
+</blockquote>
+
+<ul>
+  <li><a href="/learning/llm-guide/">开始阅读：大模型使用教程</a></li>
 </ul>
 
-<div class="learning-topics">
+<h2 id="研究方向概览">研究方向概览</h2>
 
-    <h2 id="bearing-life">从振动信号预测轴承寿命</h2>
+<p>七个研究方向各有独立章节，正文目前留待补充，依次为：</p>
 
-    <p>如果一个轴承在第 100 小时失效，那么运行到第 80 小时时，它的剩余使用寿命（RUL）就是 20 小时。带着这个例子看论文的方法图，追踪作者如何从振动信号提取频谱能量特征，再用卷积神经网络估计剩余寿命。</p>
+<ol>
+  <li><a href="/learning/industrial-time-series/">工业时间序列</a></li>
+  <li><a href="/learning/industrial-agents/">工业智能体</a></li>
+  <li><a href="/learning/industrial-embodied-intelligence/">工业具身智能</a></li>
+  <li><a href="/learning/physics-ai/">物理 AI</a></li>
+  <li><a href="/learning/industrial-foundation-models/">工业大模型</a></li>
+  <li><a href="/learning/industrial-software/">工业软件</a></li>
+  <li><a href="/learning/industrial-internet/">工业互联网</a></li>
+</ol>
 
-    <p><strong>读图练习</strong>　选论文中的一条寿命预测曲线，标出预测偏高和偏低的区间。假设维修人员用这条曲线安排换件，哪一段可能让他们错过更换时机？</p>
+      </div>
+    
 
-    <p><a href="https://doi.org/10.1109/ACCESS.2018.2804930">阅读论文 · Prediction of Bearing Remaining Useful Life With Deep Convolution Neural Network</a></p>
+    
+    <nav class="learning-pager" aria-label="章节翻页">
+      
+        <span></span>
+      
+      
+        <a class="learning-pager-link learning-pager-next" href="/learning/llm-guide/">
+          <small>下一页 →</small>
+          <strong>大模型使用教程</strong>
+        </a>
+      
+    </nav>
+    
+  </article>
 
-    <h2 id="foundation-models">工业大模型怎样适配不同工厂</h2>
-
-    <p>先读《Industrial Foundation Model》的 IFMsys 架构图，分别找出模型训练、适配和应用三个环节。再读流程工业论文，思考连续生产中的工艺知识在哪个环节进入模型，以及哪些输出需要工程人员验证。</p>
-
-    <p><strong>画图练习</strong>　以预测产品质量为例，把历史温度记录、设备工艺说明和抽检结果放进一张流程图。标出哪些信息在作出预测时就能取得，哪些要等抽检结束后才能用来评分。</p>
-
-    <p><a href="/research/industrial-foundation-model/">Industrial Foundation Model · 中文导读与原文</a> · <a href="/research/foundation-models-process-industry/">Foundation Models for the Process Industry · 中文导读与原文</a></p>
-
-    <h2 id="multimodal">联合分析时序、频谱与工艺文本</h2>
-
-    <p>TS-MLLM 把传感器序列切成片段，用时序特征从频谱图和领域文本中选取与预测相关的信息。接着读 VLT，找到负责处理不同时序特征的专家模块。多种模态给出不一致的训练信号时，模型怎样调整它们的权重？</p>
-
-    <p><strong>对照练习</strong>　从论文中选择同一数据集、同一指标的消融实验，抄下完整模型和分别去掉不同模态后的数值，并注明指标是越高越好还是越低越好。根据这组数字，哪类信息对这项任务帮助最大？</p>
-
-    <p><a href="https://arxiv.org/abs/2603.07572">TS-MLLM · 开放稿</a> · <a href="https://doi.org/10.1109/TBDATA.2026.3695338">TS-MLLM · 期刊版</a> · <a href="/research/vlt/">VLT · 中文导读与原文</a></p>
-
-    <h2 id="physics">用物理规律检验合成曲线</h2>
-
-    <p>PhysDGM 在逆向扩散的每一步加入物理约束。读方法图时，追踪一条带噪序列如何逐步变成合成轨迹。再看实验部分，分别找出作者用什么证据判断轨迹符合物理规律，以及合成数据能否帮助预测真实设备的状态。</p>
-
-    <p><strong>评估练习</strong>　设计一张两行的对照表。一行只用真实数据训练，另一行加入合成数据。用同一批留出的真实设备比较两组的寿命预测误差。为合成序列另列一项指标，记录它偏离已知物理关系的程度。</p>
-
-    <p><a href="/research/physdgm/">PhysDGM · 中文导读与原文</a></p>
-
-    <h2 id="control">让控制智能体把需求变成可检验的指标</h2>
-
-    <p>AI Control Scientist 将任务建模、控制器设计和参数调优分给三个智能体。选一轮闭环仿真，从最初的文字要求找到对应的验收条件。仿真测量了什么，哪个结果会触发再次调参？</p>
-
-    <p><strong>设计练习</strong>　把“温度尽快稳定在 60 ℃”改写成两个能从仿真曲线上读出的指标，分别规定最高允许温度和进入目标温度范围所需的时间。在一张手绘响应曲线上标出两者，并说明你会如何判定这次设计是否合格。</p>
-
-    <p><a href="/research/ai-control-scientist/">AI Control Scientist · 中文导读与原文</a></p>
-
-    <h2 id="embodied">为工业具身智能构造训练场景</h2>
-
-    <p>当零件的尺寸或工位布局发生变化，训练场景怎样覆盖这些差异？《数字族谱》从一个设计出发生成多种产品变体，也通过改变设备和环境配置来构造不同的生产场景。可先读文中的零件定制设计案例，再回看两种族谱的关系。</p>
-
-    <p><strong>场景练习</strong>　选一个零件，画出两种尺寸和两种工位布局组成的四种场景。圈出一对只有尺寸不同的场景，再圈出一对只有布局不同的场景。用这两组分别检验模型对零件变化和布局变化的适应能力。</p>
-
-    <p><a href="https://doi.org/10.1360/SSI-2025-0093">阅读论文 · 数字族谱：驱动工业具身智能世界模型</a></p>
-
-    <p><a href="/research/">浏览团队全部研究论文</a></p>
-
-  </div>
+  <aside class="learning-toc" aria-label="本页目录">
+    <p class="learning-toc-title">目录</p>
+    <nav class="learning-toc-nav">
+      <a href="#page-top" data-active>实验室学习手册</a>
+    </nav>
+  </aside>
 </div>
+<script src="/learning/menu.js?v=1796735771" defer></script>
   </section>
 
 
     </main>
-    
-
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
+    <button type="button" class="back-to-top" aria-label="返回页面顶部" title="返回顶部">
+      <i class="icon fa-solid fa-arrow-up"></i>
+    </button>
+    <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="footer-title" href="/">
+        <strong>MetaIndux</strong>
+        <span>北航任磊教授团队</span>
+      </a>
+      <p>北京航空航天大学 · 工业大模型、工业智能体、具身智能与智能制造</p>
+      <p class="footer-address">北京市海淀区学院路37号北京航空航天大学新主楼F座</p>
     </div>
-  -->
 
-  <div>
-    
-      
-      
-      
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页 Home</a>
+      <a href="/research/">研究成果 Research</a>
+      <a href="/learning/">学习手册 Learning</a>
+      <a href="/projects/">科研项目 Projects</a>
+      <a href="/team/">团队成员 Team</a>
+      <a href="/publish/">出版物 Publish</a>
+      <a href="/contact/">联系招生 Contact</a>
+    </nav>
+
+    <div class="footer-meta">
+      <div class="footer-links">
+        
+          
+          
+          
 
 
 
@@ -567,10 +353,10 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -582,25 +368,25 @@
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
   <div class="button-wrapper">
     <a class="button" href="https://scholar.google.com/citations?user=BcSIgFEAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
-      <i class="icon fa-brands fa-google"></i>
+      <i class="icon fa-brands fa-google-scholar"></i>
       
     </a>
   </div>
 
 
-    
-      
-      
-      
+        
+          
+          
+          
 
 
 
@@ -612,14 +398,13 @@
   </div>
 
 
-    
+        
+      </div>
+      <p class="footer-copy">
+        © 2026 MetaIndux · Beihang University
+      </p>
+    </div>
   </div>
-
-  <div>
-    © 2026
-    MetaIndux
-  </div>
-
 </footer>
 
   </body>

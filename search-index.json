@@ -1,0 +1,1111 @@
+[
+  {
+    "type": "页面",
+    "title": "研究成果与学术论文 Research & Publications",
+    "subtitle": "工业大模型、工业智能体、工业时序智能与智能制造论文检索",
+    "keywords": "research publications papers 论文 成果 期刊 会议 预印本",
+    "url": "/research/"
+  },
+  {
+    "type": "手册",
+    "title": "实验室学习手册 Learning Handbook",
+    "subtitle": "大模型使用教程与七个研究方向学习目录",
+    "keywords": "learning wiki handbook 学习手册 教程 工业时间序列 工业智能体 工业具身智能 物理AI 工业大模型 工业软件 工业互联网",
+    "url": "/learning/"
+  },{
+    "type": "手册",
+    "title": "大模型使用教程",
+    "subtitle": "用一段设备实验材料练习向大模型提问、核对回答和追问论文细节。",
+    "keywords": "第一次用大模型读论文，可以从一个实验结果入手。这个练习使用虚构的轴承实验，目标是算清加入振动信号后，寿命预测的误差减少了多少。 把材料和问题放在一起 打开一个新对话，把下面整段文字复制到输入框并发送。 教学样例（虚构实验） 我们用温度信号预测轴承的剩余寿命，在 8 个测试轴承上的平均绝对误差为 12 小时。 加入振动信号后，在同样的 8 个轴承上，平均绝对误差降至 9 小时。 请只依据这段材料回答三个问题。 1. 两次实验改变了什么？哪",
+    "url": "/learning/llm-guide/"
+  },{
+    "type": "手册",
+    "title": "工业时间序列",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-time-series/"
+  },{
+    "type": "手册",
+    "title": "工业智能体",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-agents/"
+  },{
+    "type": "手册",
+    "title": "工业具身智能",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-embodied-intelligence/"
+  },{
+    "type": "手册",
+    "title": "物理 AI",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/physics-ai/"
+  },{
+    "type": "手册",
+    "title": "工业大模型",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-foundation-models/"
+  },{
+    "type": "手册",
+    "title": "工业软件",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-software/"
+  },{
+    "type": "手册",
+    "title": "工业互联网",
+    "subtitle": "实验室学习手册章节",
+    "keywords": "",
+    "url": "/learning/industrial-internet/"
+  },
+  {
+    "type": "页面",
+    "title": "科研项目与基金 Projects & Funding",
+    "subtitle": "国家重点研发计划、国家杰出青年科学基金、自然科学基金与重大专项",
+    "keywords": "projects grants funding nsfc 项目 基金 重点研发 杰青",
+    "url": "/projects/"
+  },
+  {
+    "type": "页面",
+    "title": "团队成员 Team",
+    "subtitle": "教师、研究人员、博士生、硕士生与毕业成员主页",
+    "keywords": "team members people faculty phd master alumni 成员 导师 博士 硕士",
+    "url": "/team/"
+  },
+  {
+    "type": "页面",
+    "title": "出版物 Books & Publications",
+    "subtitle": "工业人工智能、工业互联网专著与教材",
+    "keywords": "books publish textbook monograph 专著 教材 出版物 书籍",
+    "url": "/publish/"
+  },
+  {
+    "type": "页面",
+    "title": "联系我们与实验室招生 Contact & Admissions",
+    "subtitle": "每年招收硕士生、博士生、直博生（自动化学院、软件学院、中关村实验室）",
+    "keywords": "contact admissions join email address 招生 联系 邮箱 地址 保研 读博 直博",
+    "url": "/contact/"
+  },{
+    "type": "成员",
+    "title": "倪飞阳 Feiyang Ni",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Feiyang Ni",
+    "url": "/members/feiyang-ni.html"
+  },{
+    "type": "成员",
+    "title": "王海腾 Haiteng Wang",
+    "subtitle": "助理研究员 · Beihang University",
+    "keywords": "Haiteng Wang",
+    "url": "/members/haiteng-wang.html"
+  },{
+    "type": "成员",
+    "title": "陈寒 Han Chen",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Han Chen",
+    "url": "/members/han-chen.html"
+  },{
+    "type": "成员",
+    "title": "王浩天 Haotian Wang",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Haotian Wang",
+    "url": "/members/haotian-wang.html"
+  },{
+    "type": "成员",
+    "title": "李昊泽 Haoze Li",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Haoze Li",
+    "url": "/members/haoze-li.html"
+  },{
+    "type": "成员",
+    "title": "董家宝 Jiabao Dong",
+    "subtitle": "助理研究员 · Beihang University",
+    "keywords": "Jiabao Dong",
+    "url": "/members/jiabao-dong.html"
+  },{
+    "type": "成员",
+    "title": "张晶 Jing Zhang",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Jing Zhang",
+    "url": "/members/jing-zhang.html"
+  },{
+    "type": "成员",
+    "title": "晏景衡 Jingheng Yan",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Jingheng Yan",
+    "url": "/members/jingheng-yan.html"
+  },{
+    "type": "成员",
+    "title": "郭经伟 Jingwei Guo",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Jingwei Guo",
+    "url": "/members/jingwei-guo.html"
+  },{
+    "type": "成员",
+    "title": "任磊 Lei Ren",
+    "subtitle": "二级教授 / 博士生导师 · Beihang University",
+    "keywords": "Lei Ren  个人简介 任磊，工业互联网领域首位国家级领军人才、国家杰出青年科学基金获得者，国家重点研发计划工业软件重点专项首席科学家。现任复杂产品先进制造系统教育部工程研究中心主任。 北京航空航天大学二级教授、蓝天杰出教授，自动化科学与电气工程学院和软件学院教授、博士生导师，工业互联网与建模仿真系主任、智能制造与仿真技术实验室副主任。 研究领域包括工业互联网与工业软件、工业人工智能、工业大模型与工业智能体、具身智能与机器人，以及复杂系统建模仿真与智",
+    "url": "/members/lei-ren.html"
+  },{
+    "type": "成员",
+    "title": "杨凌远 Lingyuan Yang",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Lingyuan Yang",
+    "url": "/members/lingyuan-yang.html"
+  },{
+    "type": "成员",
+    "title": "焦璐 Lu Jiao",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Lu Jiao",
+    "url": "/members/lu-jiao.html"
+  },{
+    "type": "成员",
+    "title": "方芃吉 Pengji Fang",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Pengji Fang",
+    "url": "/members/pengji-fang.html"
+  },{
+    "type": "成员",
+    "title": "熊前锋 Qianfeng Xiong",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Qianfeng Xiong",
+    "url": "/members/qianfeng-xiong.html"
+  },{
+    "type": "成员",
+    "title": "李世祥 Shixiang Li",
+    "subtitle": "助理研究员 · Beihang University",
+    "keywords": "Shixiang Li",
+    "url": "/members/shixiang-li.html"
+  },{
+    "type": "成员",
+    "title": "刘帅 Shuai Liu",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Shuai Liu",
+    "url": "/members/shuai-liu.html"
+  },{
+    "type": "成员",
+    "title": "陈天宇 Tianyu Chen",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Tianyu Chen",
+    "url": "/members/tianyu-chen.html"
+  },{
+    "type": "成员",
+    "title": "赵拓 Tuo Zhao",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Tuo Zhao",
+    "url": "/members/tuo-zhao.html"
+  },{
+    "type": "成员",
+    "title": "李伟浩 Weihao Li",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Weihao Li",
+    "url": "/members/weihao-li.html"
+  },{
+    "type": "成员",
+    "title": "秦伟林 Weilin Qin",
+    "subtitle": "研究员 · CASICloud",
+    "keywords": "Weilin Qin",
+    "url": "/members/weilin-qin.html"
+  },{
+    "type": "成员",
+    "title": "曾宪超 Xianchao Zeng",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Xianchao Zeng",
+    "url": "/members/xianchao-zeng.html"
+  },{
+    "type": "成员",
+    "title": "成学军 Xuejun Cheng",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Xuejun Cheng",
+    "url": "/members/xuejun-cheng.html"
+  },{
+    "type": "成员",
+    "title": "张一凡 Yifan Zhang",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yifan Zhang",
+    "url": "/members/yifan-zhang.html"
+  },{
+    "type": "成员",
+    "title": "李奕慷 Yikang Li",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yikang Li",
+    "url": "/members/yikang-li.html"
+  },{
+    "type": "成员",
+    "title": "曾宇帆 Yufan Zeng",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yufan Zeng",
+    "url": "/members/yufan-zeng.html"
+  },{
+    "type": "成员",
+    "title": "祝云飞 Yunfei Zhu",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yunfei Zhu 软件学院 个人简介 祝云飞，北京航空航天大学软件学院2025级博士研究生，现为博士二年级，导师为任磊教授。主要研究物理AI建模与推演、工业时间序列合成与预测，关注物理规律与深度学习的融合，以及数据有限场景下的动态系统建模和设备健康管理。 研究方向 物理AI建模与推演：融合物理规律、领域知识与深度学习，研究动态系统建模和少样本物理过程重构。 工业时间序列合成与预测：研究工业时序数据生成、多模态信息融合与状态预测，面向设备健康管理和剩余寿命预测等任务",
+    "url": "/members/yunfei-zhu.html"
+  },{
+    "type": "成员",
+    "title": "王宇清 Yuqing Wang",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yuqing Wang",
+    "url": "/members/yuqing-wang.html"
+  },{
+    "type": "成员",
+    "title": "孔宇升 Yusheng Kong",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yusheng Kong",
+    "url": "/members/yusheng-kong.html"
+  },{
+    "type": "成员",
+    "title": "姚语霆 Yuting Yao",
+    "subtitle": "博士研究生 · Beihang University",
+    "keywords": "Yuting Yao",
+    "url": "/members/yuting-yao.html"
+  },{
+    "type": "成员",
+    "title": "曹志腾 Zhiteng Cao",
+    "subtitle": "硕士研究生 · Beihang University",
+    "keywords": "Zhiteng Cao",
+    "url": "/members/zhiteng-cao.html"
+  },{
+    "type": "成员",
+    "title": "贾子翟 Zidi Jia",
+    "subtitle": "助理教授 · Beihang University",
+    "keywords": "Zidi Jia",
+    "url": "/members/zidi-jia.html"
+  },{
+    "type": "项目",
+    "title": "国家重点研发计划工业软件重点专项：离散制造业智能工厂制造运营管理平台",
+    "subtitle": "2023/2024 · 国家重点研发计划",
+    "keywords": "研制新一代离散制造业智能工厂制造运营管理平台（MOM），构建基于工业大模型的智能工厂“中枢大脑”。 任磊教授任项目首席科学家，北京航空航天大学牵头",
+    "url": "/projects/"
+  },{
+    "type": "项目",
+    "title": "国家自然科学基金“未来工业互联网基础理论与关键技术”重大研究计划集成项目",
+    "subtitle": "2026 · 国家自然科学基金",
+    "keywords": "面向工业互联网国家重大战略需求，围绕未来工业互联网基础理论与关键技术开展系统研究。 承担重大研究计划集成项目；项目编号与具体分工未公开",
+    "url": "/projects/"
+  },{
+    "type": "项目",
+    "title": "国家杰出青年科学基金",
+    "subtitle": "2022 · 国家自然科学基金",
+    "keywords": "任磊教授为工业互联网领域首位国家杰出青年科学基金获得者。 任磊教授为项目获得者",
+    "url": "/projects/"
+  },{
+    "type": "项目",
+    "title": "国家863云制造重大主题项目",
+    "subtitle": "863时期 · 国家863计划",
+    "keywords": "参与形成云制造理论技术体系、原型系统与国家标准。 任磊教授曾任总体办主任、首席科学家助理",
+    "url": "/projects/"
+  },{
+    "type": "项目",
+    "title": "国家重大科技专项任务",
+    "subtitle": "2024 · 国家重大科技专项",
+    "keywords": "围绕工业互联网、工业软件与工业大模型等国家重大需求开展关键技术攻关。 承担国家重大科技专项任务；具体任务名称与分工未公开",
+    "url": "/projects/"
+  },{
+    "type": "项目",
+    "title": "国家***工业大模型专项",
+    "subtitle": "2024 · 国家专项",
+    "keywords": "围绕工业大模型理论体系、关键技术与典型应用开展研究。 承担国家级工业大模型专项；完整名称与具体分工未公开",
+    "url": "/projects/"
+  },{
+    "type": "专著",
+    "title": "Data-Driven Industrial Artificial Intelligence",
+    "subtitle": "2026 · Springer Singapore",
+    "keywords": "Methods and Applications Lei Ren; Zidi Jia 英文版系统介绍数据驱动工业人工智能的建模方法、工业案例与工程应用，面向智能制造、人工智能、工业互联网和数据科学领域的研究者与工程技术人员。",
+    "url": "/publish/"
+  },{
+    "type": "专著",
+    "title": "数据驱动的工业人工智能：建模方法与应用",
+    "subtitle": "2024 · 机械工业出版社",
+    "keywords": "Data-Driven Industrial Artificial Intelligence: Modeling Methods and Applications 任磊 围绕工业大数据分析与工业人工智能模型构建，系统介绍工业时序建模、低质数据增强、多源数据融合、跨域建模及云边协同等方法与典型应用。",
+    "url": "/publish/"
+  },{
+    "type": "专著",
+    "title": "工业互联网导论",
+    "subtitle": "2024 · 清华大学出版社",
+    "keywords": "Introduction to the Industrial Internet 任磊；张霖；赖李媛君 系统阐述工业互联网的发展背景、体系架构、网络、平台、安全与人机物共融关键技术，是国家高等教育智慧教育平台和学堂在线“工业互联网”数字课程配套教材。",
+    "url": "/publish/"
+  },{
+    "type": "论文",
+    "title": "数字族谱：驱动工业具身智能世界模型",
+    "subtitle": "2025 · 中国科学：信息科学, 2025",
+    "keywords": "Digital Genealogy: Empowering Industrial Embodied Intelligence World Model Lei Ren Jiabao Dong Xianchao Zeng Lingyuan Yang Yuqing Wang Bohu Li et al. Digital Genealogy Embodied Intelligence World Models",
+    "url": "/research/"
+  },{
+    "type": "论文",
+    "title": "工业智能体：体系架构、关键技术与未来展望",
+    "subtitle": "2026 · 中国科学杂志社",
+    "keywords": "Industrial Agents: Architecture, Key Technologies, and Future Prospects Lei Ren Haiteng Wang Jiabao Dong Jing Zhang Jingheng Yan Zhiteng Cao Shixiang Li Yuanjun Laili Lin Zhang Bohu Li et al. Industrial Agents Agentic AI Multi-Agent Collaboration",
+    "url": "/research/"
+  },{
+    "type": "论文",
+    "title": "AI Control Scientist: LLM-driven Agentic System for Automated Control Design",
+    "subtitle": "2026 · arXiv:2608.26780",
+    "keywords": "Haiteng Wang Weihao Li Jing Zhang Lei Ren Preprint Foundation Models Industrial Agents Industrial Software & Control 10.48550/arXiv.2608.26780",
+    "url": "/research/ai-control-scientist/"
+  },{
+    "type": "论文",
+    "title": "Physics-informed Diffusion Generative Model for Time-Series Data Synthesis in Dynamic Systems",
+    "subtitle": "2026 · arXiv:2608.10941",
+    "keywords": "Haiteng Wang Yunfei Zhu Tao Wang Yikang Li Jiabao Dong Xiaoge Zhang Lei Ren Preprint Foundation Models Industrial Time Series 10.48550/arXiv.2608.10941",
+    "url": "/research/physdgm/"
+  },{
+    "type": "论文",
+    "title": "VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence",
+    "subtitle": "2026 · arXiv:2607.14510",
+    "keywords": "Haiteng Wang Jingheng Yan Xiaokang Wang Lei Ren Preprint Foundation Models Industrial Time Series 10.48550/arXiv.2607.14510",
+    "url": "/research/vlt/"
+  },{
+    "type": "论文",
+    "title": "TS-MLLM: A Multi-Modal Large Language Model-based Framework for Industrial Time-Series Big Data Analysis",
+    "subtitle": "2026 · arXiv:2603.07572",
+    "keywords": "Haiteng Wang Yikang Li Yunfei Zhu Jingheng Yan Lei Ren Laurence T. Yang Preprint Foundation Models Industrial Time Series 10.48550/arXiv.2603.07572",
+    "url": "/research/ts-mllm/"
+  },{
+    "type": "论文",
+    "title": "Intelligent system modeling using GenAI: A methodology for automated simulation model generation",
+    "subtitle": "2026 · Simul. Model. Pract. Theory",
+    "keywords": "Lin Zhang Yuteng Zhang Dusit Niyato Lei Ren Pengfei Gu Zhen Chen Yuanjun Laili Wentong Cai Agostino G. Bruzzone Journal Foundation Models 10.1016/j.simpat.2025.103236",
+    "url": "/research/?search=Intelligent%20system%20modeling%20using%20GenAI:%20A%20methodology%20for%20a"
+  },{
+    "type": "论文",
+    "title": "Integrated Task and Motion Planner Using Hierarchical Reinforcement Learning for Multi-Robot Collaboration",
+    "subtitle": "2026 · IEEE Trans Autom. Sci. Eng",
+    "keywords": "Junnan Zhang Chaoxu Mu Ke Wang Lei Ren Journal Industrial Agents Knowledge & Decision Intelligence 10.1109/TASE.2025.3641025",
+    "url": "/research/?search=Integrated%20Task%20and%20Motion%20Planner%20Using%20Hierarchical%20Reinfo"
+  },{
+    "type": "论文",
+    "title": "IEI-TIA: Industrial Embodied Intelligence Trustworthy Interpretable Agent for Robotic Long-Horizon and Repetitive Tasks",
+    "subtitle": "2026 · IEEE Trans Autom. Sci. Eng",
+    "keywords": "Jiabao Dong Lingyuan Yang Pengji Fang Shixiang Li Yusheng Kong Lei Ren Journal Industrial Agents 10.1109/TASE.2026.3687369",
+    "url": "/research/?search=IEI-TIA:%20Industrial%20Embodied%20Intelligence%20Trustworthy%20Interp"
+  },{
+    "type": "论文",
+    "title": "Distributed Flexible Job Shop Scheduling With Heterogeneous Transportation Resources Constraints via Deep Reinforcement Learning and Graph Neural Network",
+    "subtitle": "2026 · IEEE Trans. Syst. Man Cybern. Syst",
+    "keywords": "Kaikai Zhu Xiaobin Li Pei Jiang Min Cheng Yuanqing Wu Kaizhou Gao Lei Ren Journal Knowledge & Decision Intelligence Smart Manufacturing 10.1109/TSMC.2026.3656196",
+    "url": "/research/?search=Distributed%20Flexible%20Job%20Shop%20Scheduling%20With%20Heterogeneous%20"
+  },{
+    "type": "论文",
+    "title": "Digital Genealogy: AIGC-Driven Evolution of Digital Twin for Future Smart Manufacturing",
+    "subtitle": "2026 · IEEE Trans Autom. Sci. Eng",
+    "keywords": "Lei Ren Jiabao Dong Xianchao Zeng Lingyuan Yang Yuqing Wang Journal Foundation Models Smart Manufacturing 10.1109/TASE.2025.3579689",
+    "url": "/research/?search=Digital%20Genealogy:%20AIGC-Driven%20Evolution%20of%20Digital%20Twin%20for"
+  },{
+    "type": "论文",
+    "title": "CoMA-IKG: LLM-Driven Multiagent Framework for Automated Construction of Industrial Knowledge Graph",
+    "subtitle": "2026 · IEEE Trans. Ind. Informatics",
+    "keywords": "Jing Zhang Haiteng Wang Zidi Jia Jiabao Dong Lei Ren Journal Foundation Models Industrial Agents Knowledge & Decision Intelligence 10.1109/TII.2026.3660116",
+    "url": "/research/?search=CoMA-IKG:%20LLM-Driven%20Multiagent%20Framework%20for%20Automated%20Cons"
+  },{
+    "type": "论文",
+    "title": "CoLLM: Industrial Large-Small Model Collaboration With Fuzzy Decision-Making Agent and Self-Reflection",
+    "subtitle": "2026 · IEEE Trans. Fuzzy Syst",
+    "keywords": "Haiteng Wang Lei Ren Tuo Zhao Lu Jiao Journal Foundation Models Industrial Agents Knowledge & Decision Intelligence 10.1109/TFUZZ.2025.3594229",
+    "url": "/research/?search=CoLLM:%20Industrial%20Large-Small%20Model%20Collaboration%20With%20Fuzzy"
+  },{
+    "type": "论文",
+    "title": "AMR-Net: Adaptive Temporal-Channel Multiresolution Network for Industrial Time-Series Prediction",
+    "subtitle": "2026 · IEEE Trans. Ind. Informatics",
+    "keywords": "Haiteng Wang Lei Ren Tuo Zhao Journal Industrial Time Series 10.1109/TII.2025.3639733",
+    "url": "/research/?search=AMR-Net:%20Adaptive%20Temporal-Channel%20Multiresolution%20Network%20f"
+  },{
+    "type": "论文",
+    "title": "A Self-Supervised CAD Sequence Generation Framework for Modeling Process Discovery",
+    "subtitle": "2026 · IEEE Trans. Ind. Informatics",
+    "keywords": "Yuqing Wang Lei Ren Haiteng Wang Journal 10.1109/TII.2025.3640846",
+    "url": "/research/?search=A%20Self-Supervised%20CAD%20Sequence%20Generation%20Framework%20for%20Mode"
+  },{
+    "type": "论文",
+    "title": "A Hierarchical Vision-Language and Reinforcement Learning Framework for Robotic Task and Motion Planning in Collaborative Manipulation",
+    "subtitle": "2026 · IEEE Robotics Autom. Lett",
+    "keywords": "Junnan Zhang Chaoxu Mu Xin Xu Lei Ren Journal Industrial Agents Knowledge & Decision Intelligence 10.1109/LRA.2025.3629984",
+    "url": "/research/?search=A%20Hierarchical%20Vision-Language%20and%20Reinforcement%20Learning%20Fr"
+  },{
+    "type": "论文",
+    "title": "Foundation Models for the Process Industry: Challenges and Opportunities",
+    "subtitle": "2025 · Engineering 52: 53-59",
+    "keywords": "Lei Ren Haiteng Wang Yuqing Wang Keke Huang Lihui Wang Bohu Li Journal Foundation Models Process Industry Industrial AI 10.1016/j.eng.2025.03.023",
+    "url": "/research/foundation-models-process-industry/"
+  },{
+    "type": "论文",
+    "title": "TKDA: A Tensor-Based Knowledge Distillation Approach of Anomaly Detection for Industrial Cyber-Physical Intelligence",
+    "subtitle": "2025 · IEEE Trans. Ind. Informatics",
+    "keywords": "Xiaokang Wang Weiping Fang Songhe Yuan Lei Ren Laurence T. Yang M. Jamal Deen Journal Industrial Time Series Industrial Internet & Edge 10.1109/TII.2025.3582372",
+    "url": "/research/?search=TKDA:%20A%20Tensor-Based%20Knowledge%20Distillation%20Approach%20of%20Anom"
+  },{
+    "type": "论文",
+    "title": "Tensor-Representation-Based Multiview Attributed Graph Clustering With Smooth Structure",
+    "subtitle": "2025 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Yuan Gao Qian Zhao Laurence T. Yang Jing Yang Lei Ren Journal Knowledge & Decision Intelligence 10.1109/TNNLS.2025.3526590",
+    "url": "/research/?search=Tensor-Representation-Based%20Multiview%20Attributed%20Graph%20Clust"
+  },{
+    "type": "论文",
+    "title": "MetaIndux-TS: Frequency-Aware AIGC Foundation Model for Industrial Time Series",
+    "subtitle": "2025 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Haiteng Wang Lei Ren Yikang Li Yuqing Wang Journal Foundation Models Industrial Time Series 10.1109/TNNLS.2025.3577203",
+    "url": "/research/?search=MetaIndux-TS:%20Frequency-Aware%20AIGC%20Foundation%20Model%20for%20Indu"
+  },{
+    "type": "论文",
+    "title": "MetaIndux-PLC: A Control Logic-Guided LLM for PLC code generation in industrial control systems",
+    "subtitle": "2025 · Appl. Soft Comput",
+    "keywords": "Lei Ren Haotian Wang Jiabao Dong Haiteng Wang Shuai Liu Yuanjun Laili Lin Zhang Journal Foundation Models Industrial Software & Control 10.1016/j.asoc.2025.113673",
+    "url": "/research/?search=MetaIndux-PLC:%20A%20Control%20Logic-Guided%20LLM%20for%20PLC%20code%20gener"
+  },{
+    "type": "论文",
+    "title": "MBSE 2.0: Toward More Integrated, Comprehensive, and Intelligent MBSE",
+    "subtitle": "2025 · Syst",
+    "keywords": "Lin Zhang Zhen Chen Yuanjun Laili Lei Ren M. Jamal Deen Wentong Cai Yuteng Zhang Yuqing Zeng Pengfei Gu Journal 10.3390/systems13070584",
+    "url": "/research/?search=MBSE%202.0:%20Toward%20More%20Integrated,%20Comprehensive,%20and%20Intelli"
+  },{
+    "type": "论文",
+    "title": "Interleaving and cross-attention presents efficient knowledge graph embedding",
+    "subtitle": "2025 · Expert Syst. Appl",
+    "keywords": "Jinwang Wu Yuanjun Laili Chengwen Qi Zhuoqun Li Lei Ren Journal Knowledge & Decision Intelligence 10.1016/j.eswa.2025.126930",
+    "url": "/research/?search=Interleaving%20and%20cross-attention%20presents%20efficient%20knowledg"
+  },{
+    "type": "论文",
+    "title": "Industrial Foundation Model",
+    "subtitle": "2025 · IEEE Trans. Cybern",
+    "keywords": "Lei Ren Haiteng Wang Jiabao Dong Zidi Jia Shixiang Li Yuqing Wang Yuanjun Laili Di Huang Lin Zhang Bo Hu Li Journal Foundation Models 10.1109/TCYB.2025.3527632",
+    "url": "/research/industrial-foundation-model/"
+  },{
+    "type": "论文",
+    "title": "GL-MHSA:A Demand Forecasting Method for Related Products in Parts Supply Chain System",
+    "subtitle": "2025 · INDIN",
+    "keywords": "Jing Zhang Lei Ren Jin Cui Jiajie Wu Yuqing Wang Haiteng Wang Zuo-Jun Max Shen Conference Smart Manufacturing 10.1109/INDIN64977.2025.11279159",
+    "url": "/research/?search=GL-MHSA:A%20Demand%20Forecasting%20Method%20for%20Related%20Products%20in%20"
+  },{
+    "type": "论文",
+    "title": "GenAI for Simulation Model in Model-Based Systems Engineering",
+    "subtitle": "2025 · CoRR",
+    "keywords": "Lin Zhang Yuteng Zhang Dusit Niyato Lei Ren Pengfei Gu Zhen Chen Yuanjun Laili Wentong Cai Agostino G. Bruzzone Preprint Foundation Models 10.48550/arXiv.2503.06422",
+    "url": "/research/?search=GenAI%20for%20Simulation%20Model%20in%20Model-Based%20Systems%20Engineerin"
+  },{
+    "type": "论文",
+    "title": "FDformer: A Fuzzy Dynamic Transformer-Based Network for Efficient Industrial Time Series Prediction",
+    "subtitle": "2025 · IEEE Trans. Fuzzy Syst",
+    "keywords": "Lei Ren Tuo Zhao Haiteng Wang Journal Industrial Time Series Knowledge & Decision Intelligence 10.1109/TFUZZ.2025.3549920",
+    "url": "/research/?search=FDformer:%20A%20Fuzzy%20Dynamic%20Transformer-Based%20Network%20for%20Effi"
+  },{
+    "type": "论文",
+    "title": "Efficient 3-D Model Machining Strategy Prediction With Topology-Spanning Aggregation and GMU Data Augmentation",
+    "subtitle": "2025 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Yuqing Wang Wei Chen Haiteng Wang Journal Smart Manufacturing 10.1109/TII.2024.3523552",
+    "url": "/research/?search=Efficient%203-D%20Model%20Machining%20Strategy%20Prediction%20With%20Topol"
+  },{
+    "type": "论文",
+    "title": "DADN: A Dynamic Anomaly Detection Network for Multivariate Time Series Data of the Industrial Internet of Things",
+    "subtitle": "2025 · IEEE Trans. Ind. Informatics",
+    "keywords": "Yusheng Kong Jingwei Guo Lei Ren Guoliang Kang Yazhe Wang Jinhu Lü Journal Industrial Time Series Industrial Internet & Edge 10.1109/TII.2025.3563540",
+    "url": "/research/?search=DADN:%20A%20Dynamic%20Anomaly%20Detection%20Network%20for%20Multivariate%20T"
+  },{
+    "type": "论文",
+    "title": "Communication Intensive Task Offloading With IDMZ for Secure Industrial Edge Computing",
+    "subtitle": "2025 · IEEE Trans. Cloud Comput",
+    "keywords": "Yuanjun Laili Jiabei Gong Yusheng Kong Fei Wang Lei Ren Lin Zhang Journal Industrial Internet & Edge 10.1109/TCC.2025.3548043",
+    "url": "/research/?search=Communication%20Intensive%20Task%20Offloading%20With%20IDMZ%20for%20Secure"
+  },{
+    "type": "论文",
+    "title": "Collaborative task scheduling in IIoT: A comparative study of evolutionary algorithms and deep reinforcement learning",
+    "subtitle": "2025 · J. Ind. Inf. Integr",
+    "keywords": "Zhen Chen Xiaohan Wang Yuanjun Laili Lin Zhang Wentong Cai Lei Ren Zhihao Liu Journal Industrial Internet & Edge Knowledge & Decision Intelligence 10.1016/j.jii.2025.100930",
+    "url": "/research/?search=Collaborative%20task%20scheduling%20in%20IIoT:%20A%20comparative%20study%20o"
+  },{
+    "type": "论文",
+    "title": "BGRN: A Binarized Multimodal Fusion Grasp Prediction Network with Information Recovery Connection",
+    "subtitle": "2025 · INDIN",
+    "keywords": "Shixiang Li Jiabao Dong Yusheng Kong Haiteng Wang Zidi Jia Lei Ren Conference Industrial Agents 10.1109/INDIN64977.2025.11279214",
+    "url": "/research/?search=BGRN:%20A%20Binarized%20Multimodal%20Fusion%20Grasp%20Prediction%20Network"
+  },{
+    "type": "论文",
+    "title": "An AIGC-Driven Score-Based Diffusion Approach for Industrial Time Series",
+    "subtitle": "2025 · IEEE Internet Things J",
+    "keywords": "Lei Ren Jinwang Li Haiteng Wang Journal Foundation Models Industrial Time Series 10.1109/JIOT.2024.3509029",
+    "url": "/research/?search=An%20AIGC-Driven%20Score-Based%20Diffusion%20Approach%20for%20Industrial"
+  },{
+    "type": "论文",
+    "title": "AIGC for Industrial Time Series: From Deep-Generative Models to Large-Generative Models",
+    "subtitle": "2025 · IEEE Trans. Syst. Man Cybern. Syst",
+    "keywords": "Lei Ren Haiteng Wang Jinwang Li Yang Tang Chunhua Yang Journal Foundation Models Industrial Time Series 10.1109/TSMC.2025.3598252",
+    "url": "/research/?search=AIGC%20for%20Industrial%20Time%20Series:%20From%20Deep-Generative%20Models"
+  },{
+    "type": "论文",
+    "title": "ABNN: Adaptive-Gating Binary Neural Network With Dynamic Activation Quantization for Industrial Health Status Prediction",
+    "subtitle": "2025 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Shixiang Li Haiteng Wang Yuanjun Laili Journal Industrial Time Series 10.1109/TNNLS.2025.3577620",
+    "url": "/research/?search=ABNN:%20Adaptive-Gating%20Binary%20Neural%20Network%20With%20Dynamic%20Act"
+  },{
+    "type": "论文",
+    "title": "A Two-Stage Privacy-Preserving Domain Adaptation for Industrial Time-Series Prediction",
+    "subtitle": "2025 · IEEE Trans. Emerg. Top. Comput. Intell",
+    "keywords": "Zidi Jia Lei Ren Haiteng Wang Yuanjun Laili Journal Industrial Time Series Knowledge & Decision Intelligence 10.1109/TETCI.2024.3502418",
+    "url": "/research/?search=A%20Two-Stage%20Privacy-Preserving%20Domain%20Adaptation%20for%20Industr"
+  },{
+    "type": "论文",
+    "title": "A triple population adaptive differential evolution",
+    "subtitle": "2025 · Inf. Sci",
+    "keywords": "Jiabei Gong Yuanjun Laili Jiayi Zhang Lin Zhang Lei Ren Journal Knowledge & Decision Intelligence 10.1016/j.ins.2024.121401",
+    "url": "/research/?search=A%20triple%20population%20adaptive%20differential%20evolution"
+  },{
+    "type": "论文",
+    "title": "A Lightweight Group Transformer-Based Time Series Reduction Network for Edge Intelligence and Its Application in Industrial RUL Prediction",
+    "subtitle": "2025 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Haiteng Wang Tingyu Mo Laurence T. Yang Journal Industrial Time Series 10.1109/TNNLS.2023.3347227",
+    "url": "/research/?search=A%20Lightweight%20Group%20Transformer-Based%20Time%20Series%20Reduction%20"
+  },{
+    "type": "论文",
+    "title": "A Contrastive Representation Domain Adaptation Method for Industrial Time-Series Cross-Domain Prediction",
+    "subtitle": "2025 · IEEE Trans. Ind. Informatics",
+    "keywords": "Zidi Jia Lei Ren Yang Tang Journal Industrial Time Series Knowledge & Decision Intelligence 10.1109/TII.2024.3523572",
+    "url": "/research/?search=A%20Contrastive%20Representation%20Domain%20Adaptation%20Method%20for%20In"
+  },{
+    "type": "论文",
+    "title": "Temporal-Frequency Attention Focusing for Time Series Extrinsic Regression via Auxiliary Task",
+    "subtitle": "2024 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Tingyu Mo Xuejun Cheng Xi Li Journal Industrial Time Series 10.1109/TNNLS.2023.3287318",
+    "url": "/research/?search=Temporal-Frequency%20Attention%20Focusing%20for%20Time%20Series%20Extrin"
+  },{
+    "type": "论文",
+    "title": "Single/Multi-Source Black-Box Domain Adaption for Sensor Time Series Data",
+    "subtitle": "2024 · IEEE Trans. Cybern",
+    "keywords": "Lei Ren Xuejun Cheng Journal Industrial Time Series 10.1109/TCYB.2023.3300832",
+    "url": "/research/?search=Single/Multi-Source%20Black-Box%20Domain%20Adaption%20for%20Sensor%20Tim"
+  },{
+    "type": "论文",
+    "title": "Meta-learning Based Domain Generalization Framework for Fault Diagnosis With Gradient Aligning and Semantic Matching",
+    "subtitle": "2024 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Tingyu Mo Xuejun Cheng Journal Industrial Time Series 10.1109/TII.2023.3264111",
+    "url": "/research/?search=Meta-learning%20Based%20Domain%20Generalization%20Framework%20for%20Faul"
+  },{
+    "type": "论文",
+    "title": "Industrial Metaverse for Smart Manufacturing: Model, Architecture, and Applications",
+    "subtitle": "2024 · IEEE Trans. Cybern",
+    "keywords": "Lei Ren Jiabao Dong Lin Zhang Yuanjun Laili Xiaokang Wang Yue Qi Bo Hu Li Lihui Wang Laurence T. Yang M. Jamal Deen Journal Smart Manufacturing 10.1109/TCYB.2024.3372591",
+    "url": "/research/?search=Industrial%20Metaverse%20for%20Smart%20Manufacturing:%20Model,%20Archite"
+  },{
+    "type": "论文",
+    "title": "DSAC-Configured Differential Evolution for Cloud-Edge-Device Collaborative Task Scheduling",
+    "subtitle": "2024 · IEEE Trans. Ind. Informatics",
+    "keywords": "Yuanjun Laili Xiaohan Wang Lin Zhang Lei Ren Journal Knowledge & Decision Intelligence 10.1109/TII.2023.3281661",
+    "url": "/research/?search=DSAC-Configured%20Differential%20Evolution%20for%20Cloud-Edge-Device"
+  },{
+    "type": "论文",
+    "title": "DLformer: A Dynamic Length Transformer-Based Network for Efficient Feature Representation in Remaining Useful Life Prediction",
+    "subtitle": "2024 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Haiteng Wang Gao Huang Journal Industrial Time Series 10.1109/TNNLS.2023.3257038",
+    "url": "/research/?search=DLformer:%20A%20Dynamic%20Length%20Transformer-Based%20Network%20for%20Eff"
+  },{
+    "type": "论文",
+    "title": "Digital Twin Robotic System With Continuous Learning for Grasp Detection in Variable Scenes",
+    "subtitle": "2024 · IEEE Trans. Ind. Electron",
+    "keywords": "Lei Ren Jiabao Dong Di Huang Jinhu Lü Journal Industrial Agents 10.1109/TIE.2023.3299049",
+    "url": "/research/?search=Digital%20Twin%20Robotic%20System%20With%20Continuous%20Learning%20for%20Gra"
+  },{
+    "type": "论文",
+    "title": "Diff-MTS: Temporal-Augmented Conditional Diffusion-based AIGC for Industrial Time Series Towards the Large Model Era",
+    "subtitle": "2024 · CoRR",
+    "keywords": "Lei Ren Haiteng Wang Yuanjun Laili Preprint Foundation Models Industrial Time Series 10.48550/arXiv.2407.11501",
+    "url": "/research/?search=Diff-MTS:%20Temporal-Augmented%20Conditional%20Diffusion-based%20AIG"
+  },{
+    "type": "论文",
+    "title": "Diff-MTS: Temporal-Augmented Conditional Diffusion-Based AIGC for Industrial Time Series Toward the Large Model Era",
+    "subtitle": "2024 · IEEE Trans. Cybern",
+    "keywords": "Lei Ren Haiteng Wang Yuanjun Laili Journal Foundation Models Industrial Time Series 10.1109/TCYB.2024.3462500",
+    "url": "/research/?search=Diff-MTS:%20Temporal-Augmented%20Conditional%20Diffusion-Based%20AIG"
+  },{
+    "type": "论文",
+    "title": "Deep Learning for Time-Series Prediction in IIoT: Progress, Challenges, and Prospects",
+    "subtitle": "2024 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Zidi Jia Yuanjun Laili Di Huang Journal Industrial Time Series Industrial Internet & Edge 10.1109/TNNLS.2023.3291371",
+    "url": "/research/?search=Deep%20Learning%20for%20Time-Series%20Prediction%20in%20IIoT:%20Progress,%20"
+  },{
+    "type": "论文",
+    "title": "Data-Driven Design of Distributed Monitoring and Optimization System for Manufacturing Systems",
+    "subtitle": "2024 · IEEE Trans. Ind. Informatics",
+    "keywords": "Hao Wang Hao Luo Lei Ren Mingyi Huo Yuchen Jiang Okyay Kaynak Journal Knowledge & Decision Intelligence Smart Manufacturing 10.1109/tii.2024.3383491",
+    "url": "/research/?search=Data-Driven%20Design%20of%20Distributed%20Monitoring%20and%20Optimizatio"
+  },{
+    "type": "论文",
+    "title": "BTFormer: A BNN-Based Trend-Aware Time-Series Prediction Model for Industrial Intelligence",
+    "subtitle": "2024 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Shixiang Li Xiaokang Wang Haiteng Wang Yuanjun Laili Journal Industrial Time Series 10.1109/TII.2024.3452181",
+    "url": "/research/?search=BTFormer:%20A%20BNN-Based%20Trend-Aware%20Time-Series%20Prediction%20Mod"
+  },{
+    "type": "论文",
+    "title": "BTCAN: A Binary Trend-Aware Network for Industrial Edge Intelligence and Application in Aero-Engine RUL Prediction",
+    "subtitle": "2024 · IEEE Trans. Instrum. Meas",
+    "keywords": "Lei Ren Shixiang Li Yuanjun Laili Lin Zhang Journal Industrial Time Series 10.1109/TIM.2024.3428643",
+    "url": "/research/?search=BTCAN:%20A%20Binary%20Trend-Aware%20Network%20for%20Industrial%20Edge%20Inte"
+  },{
+    "type": "论文",
+    "title": "AIGC for Industrial Time Series: From Deep Generative Models to Large Generative Models",
+    "subtitle": "2024 · CoRR",
+    "keywords": "Lei Ren Haiteng Wang Yang Tang Chunhua Yang Preprint Foundation Models Industrial Time Series 10.48550/arXiv.2407.11480",
+    "url": "/research/?search=AIGC%20for%20Industrial%20Time%20Series:%20From%20Deep%20Generative%20Models"
+  },{
+    "type": "论文",
+    "title": "A Tensor-Train-Based P2 Blockchain for Internet of Things Services",
+    "subtitle": "2024 · IEEE Internet Things J",
+    "keywords": "Xiaokang Wang Laurence T. Yang Dongdong Huo Lei Ren M. Jamal Deen Journal Industrial AI 10.1109/JIOT.2024.3364528",
+    "url": "/research/?search=A%20Tensor-Train-Based%20P2%20Blockchain%20for%20Internet%20of%20Things%20Se"
+  },{
+    "type": "论文",
+    "title": "A template augmented distant supervision framework for Chinese named entity recognition",
+    "subtitle": "2024 · Int. J. Model. Simul. Sci. Comput",
+    "keywords": "Chengwen Qi Yuanjun Laili Lei Ren Lin Zhang Bowen Li Journal Industrial AI 10.1142/S1793962324500181",
+    "url": "/research/?search=A%20template%20augmented%20distant%20supervision%20framework%20for%20Chine"
+  },{
+    "type": "论文",
+    "title": "A hardware acceleration Framework of Reconfigurable Edge Modules for Convolutional Neural Networks",
+    "subtitle": "2024 · IECON",
+    "keywords": "Yiming Qiao Zidi Jia Shixiang Li Lei Ren Conference Industrial AI 10.1109/IECON55916.2024.10905517",
+    "url": "/research/?search=A%20hardware%20acceleration%20Framework%20of%20Reconfigurable%20Edge%20Mod"
+  },{
+    "type": "论文",
+    "title": "A Digital Twin Modeling Code Generation Framework based on Large Language Model",
+    "subtitle": "2024 · IECON",
+    "keywords": "Jiabao Dong Lei Ren Conference Foundation Models 10.1109/IECON55916.2024.10905976",
+    "url": "/research/?search=A%20Digital%20Twin%20Modeling%20Code%20Generation%20Framework%20based%20on%20L"
+  },{
+    "type": "论文",
+    "title": "A Cloud-Edge Intelligent Collaborative Framework and Its Applications in AIGC and Digital Twins",
+    "subtitle": "2024 · IECON",
+    "keywords": "Haiteng Wang Lu Jiao Tuo Zhao Lei Ren Conference Foundation Models 10.1109/IECON55916.2024.10905560",
+    "url": "/research/?search=A%20Cloud-Edge%20Intelligent%20Collaborative%20Framework%20and%20Its%20App"
+  },{
+    "type": "论文",
+    "title": "A Cloud-Edge Adaptive Framework for Equipment Predictive Maintenance in IIoT",
+    "subtitle": "2024 · IECON",
+    "keywords": "Zidi Jia Lei Ren Conference Industrial Internet & Edge 10.1109/IECON55916.2024.10905820",
+    "url": "/research/?search=A%20Cloud-Edge%20Adaptive%20Framework%20for%20Equipment%20Predictive%20Mai"
+  },{
+    "type": "论文",
+    "title": "A Binary Grasp Pose Discriminator with Attention-Bridging Based on Local Grasp Units",
+    "subtitle": "2024 · IECON",
+    "keywords": "Yuqing Wang Jiabao Dong Jing Zhang Lei Ren Conference Industrial Agents 10.1109/IECON55916.2024.10905582",
+    "url": "/research/?search=A%20Binary%20Grasp%20Pose%20Discriminator%20with%20Attention-Bridging%20Ba"
+  },{
+    "type": "论文",
+    "title": "Time-Varying Gaussian Encoder-Based Adaptive Sensor-Weighted Method for Turbofan Engine Remaining Useful Life Prediction",
+    "subtitle": "2023 · IEEE Trans. Instrum. Meas",
+    "keywords": "Lei Ren Haiteng Wang Zidi Jia Yuanjun Laili Lin Zhang Journal Industrial Time Series 10.1109/TIM.2023.3291733",
+    "url": "/research/?search=Time-Varying%20Gaussian%20Encoder-Based%20Adaptive%20Sensor-Weighted"
+  },{
+    "type": "论文",
+    "title": "SuperMini-seg: An ultra lightweight network for COVID-19 lung infection segmentation from CT images",
+    "subtitle": "2023 · Biomed. Signal Process. Control",
+    "keywords": "Yuan Yang Lin Zhang Lei Ren Longfei Zhou Xiaohan Wang Journal Industrial AI 10.1016/j.bspc.2023.104896",
+    "url": "/research/?search=SuperMini-seg:%20An%20ultra%20lightweight%20network%20for%20COVID-19%20lun"
+  },{
+    "type": "论文",
+    "title": "QTT-DLSTM: A Cloud-Edge-Aided Distributed LSTM for Cyber-Physical-Social Big Data",
+    "subtitle": "2023 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Xiaokang Wang Lei Ren Ruixue Yuan Laurence T. Yang M. Jamal Deen Journal Industrial Internet & Edge 10.1109/TNNLS.2022.3140238",
+    "url": "/research/?search=QTT-DLSTM:%20A%20Cloud-Edge-Aided%20Distributed%20LSTM%20for%20Cyber-Phy"
+  },{
+    "type": "论文",
+    "title": "Parallel Scheduling of Large-Scale Tasks for Industrial Cloud-Edge Collaboration",
+    "subtitle": "2023 · IEEE Internet Things J",
+    "keywords": "Yuanjun Laili Fuqiang Guo Lei Ren Xiang Li Yulin Li Lin Zhang Journal Knowledge & Decision Intelligence 10.1109/JIOT.2021.3139689",
+    "url": "/research/?search=Parallel%20Scheduling%20of%20Large-Scale%20Tasks%20for%20Industrial%20Clou"
+  },{
+    "type": "论文",
+    "title": "MMViT-Seg: A lightweight transformer and CNN fusion network for COVID-19 segmentation",
+    "subtitle": "2023 · Comput. Methods Programs Biomed",
+    "keywords": "Yuan Yang Lin Zhang Lei Ren Xiaohan Wang Journal Industrial AI 10.1016/j.cmpb.2023.107348",
+    "url": "/research/?search=MMViT-Seg:%20A%20lightweight%20transformer%20and%20CNN%20fusion%20network%20"
+  },{
+    "type": "论文",
+    "title": "MCTAN: A Novel Multichannel Temporal Attention-Based Network for Industrial Health Indicator Prediction",
+    "subtitle": "2023 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Yuxin Liu Di Huang Keke Huang Chunhua Yang Journal Industrial Time Series 10.1109/TNNLS.2021.3136768",
+    "url": "/research/?search=MCTAN:%20A%20Novel%20Multichannel%20Temporal%20Attention-Based%20Network"
+  },{
+    "type": "论文",
+    "title": "Distributed autoencoder classifier network for small-scale and scattered COVID-19 dataset classification",
+    "subtitle": "2023 · Int. J. Imaging Syst. Technol",
+    "keywords": "Yuan Yang Lin Zhang Lei Ren Xiaohan Wang Journal Industrial AI 10.1002/ima.22972",
+    "url": "/research/?search=Distributed%20autoencoder%20classifier%20network%20for%20small-scale%20a"
+  },{
+    "type": "论文",
+    "title": "Custom Grasping: A Region-Based Robotic Grasping Detection Method in Industrial Cyber-Physical Systems",
+    "subtitle": "2023 · IEEE Trans Autom. Sci. Eng",
+    "keywords": "Yuanjun Laili Zelin Chen Lei Ren Xiaokang Wang M. Jamal Deen Journal Industrial Agents Industrial Internet & Edge 10.1109/TASE.2021.3139610",
+    "url": "/research/?search=Custom%20Grasping:%20A%20Region-Based%20Robotic%20Grasping%20Detection%20M"
+  },{
+    "type": "论文",
+    "title": "An ABGE-aided manufacturing knowledge graph construction approach for heterogeneous IIoT data integration",
+    "subtitle": "2023 · Int. J. Prod. Res",
+    "keywords": "Lei Ren Yingjie Li Xiaokang Wang Jin Cui Lin Zhang Journal Industrial Internet & Edge Knowledge & Decision Intelligence Smart Manufacturing 10.1080/00207543.2022.2042416",
+    "url": "/research/?search=An%20ABGE-aided%20manufacturing%20knowledge%20graph%20construction%20app"
+  },{
+    "type": "论文",
+    "title": "A Lightweight and Adaptive Knowledge Distillation Framework for Remaining Useful Life Prediction",
+    "subtitle": "2023 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Tao Wang Zidi Jia Fangyu Li Honggui Han Journal Industrial Time Series 10.1109/TII.2022.3224969",
+    "url": "/research/?search=A%20Lightweight%20and%20Adaptive%20Knowledge%20Distillation%20Framework%20"
+  },{
+    "type": "论文",
+    "title": "A Binocular Vision Application in IoT: Realtime Trustworthy Road Condition Detection System in Passable Area",
+    "subtitle": "2023 · IEEE Trans. Ind. Informatics",
+    "keywords": "Qiwei Xie Xiyuan Hu Lei Ren Lianyong Qi Zhao Sun Journal Industrial AI 10.1109/TII.2022.3145858",
+    "url": "/research/?search=A%20Binocular%20Vision%20Application%20in%20IoT:%20Realtime%20Trustworthy%20"
+  },{
+    "type": "论文",
+    "title": "Structured Graded Lung Rehabilitation for Children with Mechanical Ventilation",
+    "subtitle": "2022 · Comput. Syst. Sci. Eng",
+    "keywords": "Lei Ren Jing Hu Mei Li Ling Zhang Jinyue Xia Journal Industrial AI 10.32604/csse.2022.018640",
+    "url": "/research/?search=Structured%20Graded%20Lung%20Rehabilitation%20for%20Children%20with%20Mech"
+  },{
+    "type": "论文",
+    "title": "Robotic Disassembly Sequence Planning With Backup Actions",
+    "subtitle": "2022 · IEEE Trans Autom. Sci. Eng",
+    "keywords": "Yuanjun Laili Xiang Li Yongjing Wang Lei Ren Xiaokang Wang Journal Industrial Agents 10.1109/TASE.2021.3072663",
+    "url": "/research/?search=Robotic%20Disassembly%20Sequence%20Planning%20With%20Backup%20Actions"
+  },{
+    "type": "论文",
+    "title": "LM-CNN: A Cloud-Edge Collaborative Method for Adaptive Fault Diagnosis With Label Sampling Space Enlarging",
+    "subtitle": "2022 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Zidi Jia Tao Wang Yehan Ma Li-Hui Wang Journal Industrial Time Series 10.1109/TII.2022.3180389",
+    "url": "/research/?search=LM-CNN:%20A%20Cloud-Edge%20Collaborative%20Method%20for%20Adaptive%20Fault"
+  },{
+    "type": "论文",
+    "title": "Evaluating performance variations cross cloud data centres using multiview comparative workload traces analysis",
+    "subtitle": "2022 · Connect. Sci",
+    "keywords": "Li Ruan Xiangrong Xu Limin Xiao Lei Ren Nasro Min-Allah Yunzhi Xue Journal Industrial AI 10.1080/09540091.2021.2015289",
+    "url": "/research/?search=Evaluating%20performance%20variations%20cross%20cloud%20data%20centres%20u"
+  },{
+    "type": "论文",
+    "title": "DIMA: Distributed cooperative microservice caching for internet of things in edge computing by deep reinforcement learning",
+    "subtitle": "2022 · World Wide Web",
+    "keywords": "Hao Tian Xiaolong Xu Tingyu Lin Yong Cheng Cheng Qian Lei Ren Muhammad Bilal Journal Industrial Internet & Edge Knowledge & Decision Intelligence 10.1007/s11280-021-00939-7",
+    "url": "/research/?search=DIMA:%20Distributed%20cooperative%20microservice%20caching%20for%20inter"
+  },{
+    "type": "论文",
+    "title": "Diagnosing Evolution of Cloud Cluster via Spatio-temporal Trace Analysis",
+    "subtitle": "2022 · J. Circuits Syst. Comput",
+    "keywords": "Li Ruan Yunpeng Jiao Tingyu Lin Limin Xiao Nasro Min-Allah Lei Ren Journal Industrial Time Series 10.1142/S0218126622500694",
+    "url": "/research/?search=Diagnosing%20Evolution%20of%20Cloud%20Cluster%20via%20Spatio-temporal%20Tr"
+  },{
+    "type": "论文",
+    "title": "A Tensor-Based Computing and Optimization Model for Intelligent Edge Services",
+    "subtitle": "2022 · IEEE Netw",
+    "keywords": "Xiaokang Wang Laurence T. Yang Lei Ren Yihao Wang M. Jamal Deen Journal Knowledge & Decision Intelligence 10.1109/MNET.011.1800508",
+    "url": "/research/?search=A%20Tensor-Based%20Computing%20and%20Optimization%20Model%20for%20Intellig"
+  },{
+    "type": "论文",
+    "title": "A novel Alzheimer's disease detection approach using GAN-based brain slice image enhancement",
+    "subtitle": "2022 · Neurocomputing",
+    "keywords": "Tian Bai Mingyu Du Lin Zhang Lei Ren Li Ruan Yuan Yang Guanghao Qian Zihao Meng Li Zhao M. Jamal Deen Journal Industrial AI 10.1016/j.neucom.2022.04.012",
+    "url": "/research/?search=A%20novel%20Alzheimer's%20disease%20detection%20approach%20using%20GAN-bas"
+  },{
+    "type": "论文",
+    "title": "A Multi-Agent Reinforcement Learning Method With Route Recorders for Vehicle Routing in Supply Chain Management",
+    "subtitle": "2022 · IEEE Trans. Intell. Transp. Syst",
+    "keywords": "Lei Ren Xiaoyang Fan Jin Cui Zhen Shen Yisheng Lv Gang Xiong Journal Industrial Agents Knowledge & Decision Intelligence Smart Manufacturing 10.1109/TITS.2022.3150151",
+    "url": "/research/?search=A%20Multi-Agent%20Reinforcement%20Learning%20Method%20With%20Route%20Recor"
+  },{
+    "type": "论文",
+    "title": "A Data-Driven Self-Supervised LSTM-DeepFM Model for Industrial Soft Sensor",
+    "subtitle": "2022 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Tao Wang Yuanjun Laili Lin Zhang Journal Industrial AI 10.1109/TII.2021.3131471",
+    "url": "/research/?search=A%20Data-Driven%20Self-Supervised%20LSTM-DeepFM%20Model%20for%20Industri"
+  },{
+    "type": "论文",
+    "title": "A Cloud-Edge Collaborative Security Architecture for Industrial Digital Twin Systems",
+    "subtitle": "2022 · SmartWorld/UIC/ScalCom/DigitalTwin/PriComp/Meta",
+    "keywords": "Kong Yusheng Yazhe Wang Lei Ren Conference 10.1109/SmartWorld-UIC-ATC-ScalCom-DigitalTwin-PriComp-Metaverse56740.2022.00319",
+    "url": "/research/?search=A%20Cloud-Edge%20Collaborative%20Security%20Architecture%20for%20Industr"
+  },{
+    "type": "论文",
+    "title": "A $T^{2}$-Tensor-Aided Multiscale Transformer for Remaining Useful Life Prediction in IIoT",
+    "subtitle": "2022 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Zidi Jia Xiaokang Wang Jiabao Dong Wei Wang Journal Industrial Time Series Industrial Internet & Edge 10.1109/TII.2022.3166790",
+    "url": "/research/?search=A%20$T%5E%7B2%7D$-Tensor-Aided%20Multiscale%20Transformer%20for%20Remaining%20"
+  },{
+    "type": "论文",
+    "title": "3D Printing in the Context of Cloud Manufacturing",
+    "subtitle": "2022 · Robotics Comput. Integr. Manuf",
+    "keywords": "Jin Cui Lei Ren Jingeng Mai Pai Zheng Lin Zhang Journal Industrial Agents Smart Manufacturing 10.1016/j.rcim.2021.102256",
+    "url": "/research/?search=3D%20Printing%20in%20the%20Context%20of%20Cloud%20Manufacturing"
+  },{
+    "type": "论文",
+    "title": "Cloud-Edge-Based Lightweight Temporal Convolutional Networks for Remaining Useful Life Prediction in IIoT",
+    "subtitle": "2021 · IEEE Internet Things J",
+    "keywords": "Lei Ren Yuxin Liu Xiaokang Wang Jinhu Lü M. Jamal Deen Journal Industrial Time Series Industrial Internet & Edge 10.1109/JIOT.2020.3008170",
+    "url": "/research/?search=Cloud-Edge-Based%20Lightweight%20Temporal%20Convolutional%20Networks"
+  },{
+    "type": "论文",
+    "title": "ADTT: A Highly Efficient Distributed Tensor-Train Decomposition Method for IIoT Big Data",
+    "subtitle": "2021 · IEEE Trans. Ind. Informatics",
+    "keywords": "Xiaokang Wang Laurence T. Yang Yihao Wang Lei Ren M. Jamal Deen Journal Industrial Internet & Edge 10.1109/TII.2020.2967768",
+    "url": "/research/?search=ADTT:%20A%20Highly%20Efficient%20Distributed%20Tensor-Train%20Decomposit"
+  },{
+    "type": "论文",
+    "title": "A Tensor-Based Multiattributes Visual Feature Recognition Method for Industrial Intelligence",
+    "subtitle": "2021 · IEEE Trans. Ind. Informatics",
+    "keywords": "Xiaokang Wang Laurence Tianruo Yang Liwen Song Huihui Wang Lei Ren M. Jamal Deen Journal Industrial AI 10.1109/TII.2020.2999901",
+    "url": "/research/?search=A%20Tensor-Based%20Multiattributes%20Visual%20Feature%20Recognition%20Me"
+  },{
+    "type": "论文",
+    "title": "A Data-Driven Auto-CNN-LSTM Prediction Model for Lithium-Ion Battery Remaining Useful Life",
+    "subtitle": "2021 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Jiabao Dong Xiaokang Wang Zihao Meng Li Zhao M. Jamal Deen Journal Industrial Time Series 10.1109/TII.2020.3008223",
+    "url": "/research/?search=A%20Data-Driven%20Auto-CNN-LSTM%20Prediction%20Model%20for%20Lithium-Ion"
+  },{
+    "type": "论文",
+    "title": "A Data-Driven Approach of Product Quality Prediction for Complex Production Systems",
+    "subtitle": "2021 · IEEE Trans. Ind. Informatics",
+    "keywords": "Lei Ren Zihao Meng Xiaokang Wang Lin Zhang Laurence T. Yang Journal Smart Manufacturing 10.1109/TII.2020.3001054",
+    "url": "/research/?search=A%20Data-Driven%20Approach%20of%20Product%20Quality%20Prediction%20for%20Com"
+  },{
+    "type": "论文",
+    "title": "A comparative analysis of eleven neural networks architectures for small datasets of lung images of COVID-19 patients toward improved clinical decisions",
+    "subtitle": "2021 · Comput. Biol. Medicine",
+    "keywords": "Yuan Yang Lin Zhang Mingyu Du Jingyu Bo Haolei Liu Lei Ren Xiaohe Li M. Jamal Deen Journal Industrial AI 10.1016/j.compbiomed.2021.104887",
+    "url": "/research/?search=A%20comparative%20analysis%20of%20eleven%20neural%20networks%20architectur"
+  },{
+    "type": "论文",
+    "title": "Master data management for manufacturing big data: a method of evaluation for data network",
+    "subtitle": "2020 · World Wide Web",
+    "keywords": "Chun Zhao Lei Ren Ziqiao Zhang Zihao Meng Journal Smart Manufacturing 10.1007/s11280-019-00707-8",
+    "url": "/research/?search=Master%20data%20management%20for%20manufacturing%20big%20data:%20a%20method%20"
+  },{
+    "type": "论文",
+    "title": "Coding-Based Large-Scale Task Assignment for Industrial Edge Intelligence",
+    "subtitle": "2020 · IEEE Trans. Netw. Sci. Eng",
+    "keywords": "Lei Ren Yuanjun Laili Xiang Li Xiaokang Wang Journal Industrial AI 10.1109/TNSE.2019.2942042",
+    "url": "/research/?search=Coding-Based%20Large-Scale%20Task%20Assignment%20for%20Industrial%20Edge"
+  },{
+    "type": "论文",
+    "title": "Cloud based 3D printing service platform for personalized manufacturing",
+    "subtitle": "2020 · Sci. China Inf. Sci",
+    "keywords": "Lin Zhang Xiao Luo Lei Ren Jingeng Mai Fan Pan Zhen Zhao Bing Li Journal Smart Manufacturing 10.1007/s11432-018-9942-y",
+    "url": "/research/?search=Cloud%20based%203D%20printing%20service%20platform%20for%20personalized%20ma"
+  },{
+    "type": "论文",
+    "title": "A Wide-Deep-Sequence Model-Based Quality Prediction Method in Industrial Process Analysis",
+    "subtitle": "2020 · IEEE Trans. Neural Networks Learn. Syst",
+    "keywords": "Lei Ren Zihao Meng Xiaokang Wang Renquan Lu Laurence T. Yang Journal Industrial AI 10.1109/TNNLS.2020.3001602",
+    "url": "/research/?search=A%20Wide-Deep-Sequence%20Model-Based%20Quality%20Prediction%20Method%20i"
+  },{
+    "type": "论文",
+    "title": "A Multiobjective multifactorial optimization algorithm based on decomposition and dynamic resource allocation strategy",
+    "subtitle": "2020 · Inf. Sci",
+    "keywords": "Shuangshuang Yao Zhiming Dong Xianpeng Wang Lei Ren Journal Knowledge & Decision Intelligence 10.1016/j.ins.2019.09.058",
+    "url": "/research/?search=A%20Multiobjective%20multifactorial%20optimization%20algorithm%20based"
+  },{
+    "type": "论文",
+    "title": "A dynamic and static data based matching method for cloud 3D printing",
+    "subtitle": "2020 · Robotics Comput. Integr. Manuf",
+    "keywords": "Xiao Luo Lin Zhang Lei Ren Yuanjun Lali Journal Industrial Agents 10.1016/j.rcim.2019.101858",
+    "url": "/research/?search=A%20dynamic%20and%20static%20data%20based%20matching%20method%20for%20cloud%203D"
+  },{
+    "type": "论文",
+    "title": "Study of 3D Printing Model Aggregation and Retrieval Mechanism in Cloud Manufacturing",
+    "subtitle": "2019 · INDIN",
+    "keywords": "Xiao Luo Fan Pan Lin Zhang Lei Ren Guoqiang Shi Liqin Guo Tingyu Lin Conference Smart Manufacturing 10.1109/INDIN41052.2019.8972274",
+    "url": "/research/?search=Study%20of%203D%20Printing%20Model%20Aggregation%20and%20Retrieval%20Mechani"
+  },{
+    "type": "论文",
+    "title": "Real-Time Scheduling of Cloud Manufacturing Services Based on Dynamic Data-Driven Simulation",
+    "subtitle": "2019 · IEEE Trans. Ind. Informatics",
+    "keywords": "Longfei Zhou Lin Zhang Lei Ren Jian Wang Journal Knowledge & Decision Intelligence Smart Manufacturing 10.1109/TII.2019.2894111",
+    "url": "/research/?search=Real-Time%20Scheduling%20of%20Cloud%20Manufacturing%20Services%20Based%20o"
+  },{
+    "type": "论文",
+    "title": "Pairwise comparison learning based bearing health quantitative modeling and its application in service life prediction",
+    "subtitle": "2019 · Future Gener. Comput. Syst",
+    "keywords": "Jin Cui Lei Ren Xiaokang Wang Lin Zhang Journal Industrial AI 10.1016/j.future.2019.03.026",
+    "url": "/research/?search=Pairwise%20comparison%20learning%20based%20bearing%20health%20quantitati"
+  },{
+    "type": "论文",
+    "title": "Multi-scale Dense Gate Recurrent Unit Networks for bearing remaining useful life prediction",
+    "subtitle": "2019 · Future Gener. Comput. Syst",
+    "keywords": "Lei Ren Xuejun Cheng Xiaokang Wang Jin Cui Lin Zhang Journal Industrial Time Series 10.1016/j.future.2018.12.009",
+    "url": "/research/?search=Multi-scale%20Dense%20Gate%20Recurrent%20Unit%20Networks%20for%20bearing%20r"
+  },{
+    "type": "论文",
+    "title": "Modeling and simulation in intelligent manufacturing",
+    "subtitle": "2019 · Comput. Ind",
+    "keywords": "Lin Zhang Longfei Zhou Lei Ren Yuanjun Laili Journal Smart Manufacturing 10.1016/j.compind.2019.08.004",
+    "url": "/research/?search=Modeling%20and%20simulation%20in%20intelligent%20manufacturing"
+  },{
+    "type": "论文",
+    "title": "A Visual Analysis Approach for Understanding Durability Test Data of Automotive Products",
+    "subtitle": "2019 · ACM Trans. Intell. Syst. Technol",
+    "keywords": "Ying Zhao Lei Wang Shijie Li Fangfang Zhou Xiaoru Lin Qiang Lu Lei Ren Journal Industrial AI 10.1145/3345640",
+    "url": "/research/?search=A%20Visual%20Analysis%20Approach%20for%20Understanding%20Durability%20Test"
+  },{
+    "type": "论文",
+    "title": "A survey of visualization for smart manufacturing",
+    "subtitle": "2019 · J. Vis",
+    "keywords": "Fangfang Zhou Xiaoru Lin Chang Liu Ying Zhao Panpan Xu Liu Ren Tingmin Xue Lei Ren Journal Smart Manufacturing 10.1007/s12650-018-0530-2",
+    "url": "/research/?search=A%20survey%20of%20visualization%20for%20smart%20manufacturing"
+  },{
+    "type": "论文",
+    "title": "A Novel Cloud-Based Framework for the Elderly Healthcare Services Using Digital Twin",
+    "subtitle": "2019 · IEEE Access",
+    "keywords": "Ying Liu Lin Zhang Yuan Yang Longfei Zhou Lei Ren Fei Wang Rong Liu Zhibo Pang M. Jamal Deen Journal 10.1109/ACCESS.2019.2909828",
+    "url": "/research/?search=A%20Novel%20Cloud-Based%20Framework%20for%20the%20Elderly%20Healthcare%20Ser"
+  },{
+    "type": "论文",
+    "title": "Simulation of Production Modes for Cloud Manufacturing Enterprises",
+    "subtitle": "2018 · UV",
+    "keywords": "Longfei Zhou Lin Zhang Lei Ren Conference Smart Manufacturing 10.1109/UV.2018.8642129",
+    "url": "/research/?search=Simulation%20of%20Production%20Modes%20for%20Cloud%20Manufacturing%20Enter"
+  },{
+    "type": "论文",
+    "title": "Simulation Model of Dynamic Service Scheduling in Cloud Manufacturing",
+    "subtitle": "2018 · IECON",
+    "keywords": "Longfei Zhou Lin Zhang Lei Ren Conference Knowledge & Decision Intelligence Smart Manufacturing 10.1109/IECON.2018.8592864",
+    "url": "/research/?search=Simulation%20Model%20of%20Dynamic%20Service%20Scheduling%20in%20Cloud%20Manu"
+  },{
+    "type": "论文",
+    "title": "Remaining Useful Life Prediction for Lithium-Ion Battery: A Deep Learning Approach",
+    "subtitle": "2018 · IEEE Access",
+    "keywords": "Lei Ren Li Zhao Sheng Hong Shiqiang Zhao Hao Wang Lin Zhang Journal Industrial Time Series 10.1109/ACCESS.2018.2858856",
+    "url": "/research/?search=Remaining%20Useful%20Life%20Prediction%20for%20Lithium-Ion%20Battery:%20A%20"
+  },{
+    "type": "论文",
+    "title": "Prediction of Bearing Remaining Useful Life With Deep Convolution Neural Network",
+    "subtitle": "2018 · IEEE Access",
+    "keywords": "Lei Ren Yaqiang Sun Hao Wang Lin Zhang Journal Industrial Time Series 10.1109/ACCESS.2018.2804930",
+    "url": "/research/?search=Prediction%20of%20Bearing%20Remaining%20Useful%20Life%20With%20Deep%20Convol"
+  },{
+    "type": "论文",
+    "title": "Banded choropleth map",
+    "subtitle": "2018 · Pers. Ubiquitous Comput",
+    "keywords": "Yi Du Lei Ren Yuanchun Zhou Jianhui Li Feng Tian Guozhong Dai Journal Industrial AI 10.1007/s00779-018-1120-y",
+    "url": "/research/?search=Banded%20choropleth%20map"
+  },{
+    "type": "论文",
+    "title": "An event-triggered dynamic scheduling method for randomly arriving tasks in cloud manufacturing",
+    "subtitle": "2018 · Int. J. Comput. Integr. Manuf",
+    "keywords": "Longfei Zhou Lin Zhang Bhaba R. Sarker Yuanjun Laili Lei Ren Journal Knowledge & Decision Intelligence Smart Manufacturing 10.1080/0951192X.2017.1413252",
+    "url": "/research/?search=An%20event-triggered%20dynamic%20scheduling%20method%20for%20randomly%20ar"
+  },{
+    "type": "论文",
+    "title": "An Architecture of Knowledge Cloud Based on Manufacturing Big Data",
+    "subtitle": "2018 · IECON",
+    "keywords": "Chun Zhao Lei Ren Yuanjun Laili Liyuanjun Lai Conference Smart Manufacturing 10.1109/IECON.2018.8591529",
+    "url": "/research/?search=An%20Architecture%20of%20Knowledge%20Cloud%20Based%20on%20Manufacturing%20Bi"
+  },{
+    "type": "论文",
+    "title": "A Blockchain Model for Industrial Internet",
+    "subtitle": "2018 · iThings/GreenCom/CPSCom/SmartData",
+    "keywords": "Lei Ren Sanbao Zheng Lin Zhang Conference Industrial Internet & Edge 10.1109/Cybermatics_2018.2018.00155",
+    "url": "/research/?search=A%20Blockchain%20Model%20for%20Industrial%20Internet"
+  },{
+    "type": "论文",
+    "title": "Matching and selection of distributed 3D printing services in cloud manufacturing",
+    "subtitle": "2017 · IECON",
+    "keywords": "Longfei Zhou Lin Zhang Lei Ren Yuanjun Laili Conference Smart Manufacturing 10.1109/IECON.2017.8216815",
+    "url": "/research/?search=Matching%20and%20selection%20of%20distributed%203D%20printing%20services%20i"
+  },{
+    "type": "论文",
+    "title": "Cloud manufacturing: key characteristics and applications",
+    "subtitle": "2017 · Int. J. Comput. Integr. Manuf",
+    "keywords": "Lei Ren Lin Zhang Lihui Wang Fei Tao Xudong Chai Journal Smart Manufacturing 10.1080/0951192X.2014.902105",
+    "url": "/research/?search=Cloud%20manufacturing:%20key%20characteristics%20and%20applications"
+  },{
+    "type": "论文",
+    "title": "Challenges and Opportunity with Big Data - 19th Monterey Workshop 2016, Beijing, China, October 8-11, 2016, Revised Selected Papers",
+    "subtitle": "2017 · Monterey Workshop",
+    "keywords": "Publication Industrial AI 10.1007/978-3-319-61994-1",
+    "url": "/research/?search=Challenges%20and%20Opportunity%20with%20Big%20Data%20-%2019th%20Monterey%20Wor"
+  },{
+    "type": "论文",
+    "title": "A Production-Based Scheduling Model for Complex Products in Cloud Environment",
+    "subtitle": "2017 · ES",
+    "keywords": "Feng Li Lin Zhang Lei Ren Conference Knowledge & Decision Intelligence Smart Manufacturing 10.1109/ES.2017.25",
+    "url": "/research/?search=A%20Production-Based%20Scheduling%20Model%20for%20Complex%20Products%20in%20"
+  },{
+    "type": "论文",
+    "title": "Traffic Flow Prediction with Improved SOPIO-SVR Algorithm",
+    "subtitle": "2016 · Monterey Workshop",
+    "keywords": "Xuejun Cheng Lei Ren Jin Cui Zhiqiang Zhang Conference Industrial AI 10.1007/978-3-319-61994-1_17",
+    "url": "/research/?search=Traffic%20Flow%20Prediction%20with%20Improved%20SOPIO-SVR%20Algorithm"
+  },{
+    "type": "论文",
+    "title": "An Optimization Method for User Interface Components Based on Big Data",
+    "subtitle": "2016 · Monterey Workshop",
+    "keywords": "Fei Lyu Lei Ren Yi Du Conference Knowledge & Decision Intelligence 10.1007/978-3-319-61994-1_4",
+    "url": "/research/?search=An%20Optimization%20Method%20for%20User%20Interface%20Components%20Based%20o"
+  },{
+    "type": "论文",
+    "title": "A Model-Driven Visualization System Based on DVDL",
+    "subtitle": "2016 · Monterey Workshop",
+    "keywords": "Yi Du Lei Ren Yuanchun Zhou Jianhui Li Conference Industrial AI 10.1007/978-3-319-61994-1_2",
+    "url": "/research/?search=A%20Model-Driven%20Visualization%20System%20Based%20on%20DVDL"
+  },{
+    "type": "论文",
+    "title": "Cloud manufacturing: from concept to practice",
+    "subtitle": "2015 · Enterp. Inf. Syst",
+    "keywords": "Lei Ren Lin Zhang Fei Tao Chun Zhao Xudong Chai Xinpei Zhao Journal Smart Manufacturing 10.1080/17517575.2013.839055",
+    "url": "/research/?search=Cloud%20manufacturing:%20from%20concept%20to%20practice"
+  },{
+    "type": "论文",
+    "title": "Cloud manufacturing: a new manufacturing paradigm",
+    "subtitle": "2014 · Enterp. Inf. Syst",
+    "keywords": "Lin Zhang Yongliang Luo Fei Tao Bo Hu Li Lei Ren Xuesong Zhang Hua Guo Ying Cheng Anrui Hu Yongkui Liu Journal Smart Manufacturing 10.1080/17517575.2012.683812",
+    "url": "/research/?search=Cloud%20manufacturing:%20a%20new%20manufacturing%20paradigm"
+  },{
+    "type": "论文",
+    "title": "A sketch+fisheye interface for visual analytics of large time-series",
+    "subtitle": "2014 · IEEE VAST",
+    "keywords": "Lei Ren Yi Du Conference Industrial Time Series 10.1109/VAST.2014.7042522",
+    "url": "/research/?search=A%20sketch+fisheye%20interface%20for%20visual%20analytics%20of%20large%20tim"
+  },{
+    "type": "论文",
+    "title": "Multilevel interaction model for hierarchical tasks in information visualization",
+    "subtitle": "2013 · VINCI",
+    "keywords": "Lei Ren Jin Cui Yi Du Guozhong Dai Conference Industrial AI 10.1145/2493102.2493104",
+    "url": "/research/?search=Multilevel%20interaction%20model%20for%20hierarchical%20tasks%20in%20infor"
+  },{
+    "type": "论文",
+    "title": "Massive sensor data management framework in Cloud manufacturing based on Hadoop",
+    "subtitle": "2012 · INDIN",
+    "keywords": "Yuan Bao Lei Ren Lin Zhang Xuesong Zhang Yongliang Luo Conference Smart Manufacturing 10.1109/INDIN.2012.6301192",
+    "url": "/research/?search=Massive%20sensor%20data%20management%20framework%20in%20Cloud%20manufactur"
+  },{
+    "type": "论文",
+    "title": "A virtual machine deployment approach using knowledge curves in Cloud Simulation",
+    "subtitle": "2012 · INDIN",
+    "keywords": "Zhiyun Ren Xiao Song Lei Ren Lin Zhang Shaoyun Zhang Conference Industrial AI 10.1109/INDIN.2012.6301193",
+    "url": "/research/?search=A%20virtual%20machine%20deployment%20approach%20using%20knowledge%20curves"
+  },{
+    "type": "论文",
+    "title": "A methodology towards virtualisation-based high performance simulation platform supporting multidisciplinary design of complex products",
+    "subtitle": "2012 · Enterp. Inf. Syst",
+    "keywords": "Lei Ren Lin Zhang Fei Tao Xiaolong (Luke) Zhang Yongliang Luo Yabin Zhang Journal Industrial AI 10.1080/17517575.2011.592598",
+    "url": "/research/?search=A%20methodology%20towards%20virtualisation-based%20high%20performance%20"
+  },{
+    "type": "论文",
+    "title": "The optimal allocation model of computing resources in cloud manufacturing system",
+    "subtitle": "2011 · ICNC",
+    "keywords": "Yuanjun Laili Fei Tao Lin Zhang Lei Ren Conference Smart Manufacturing 10.1109/ICNC.2011.6022564",
+    "url": "/research/?search=The%20optimal%20allocation%20model%20of%20computing%20resources%20in%20cloud"
+  },{
+    "type": "论文",
+    "title": "DaisyViz: A model-based user interface toolkit for interactive information visualization systems",
+    "subtitle": "2010 · J. Vis. Lang. Comput",
+    "keywords": "Lei Ren Feng Tian Xiaolong Zhang Lin Zhang Journal Industrial AI 10.1016/j.jvlc.2010.05.003",
+    "url": "/research/?search=DaisyViz:%20A%20model-based%20user%20interface%20toolkit%20for%20interacti"
+  },{
+    "type": "论文",
+    "title": "DOI-Wave: A Focus+Context Interaction Technique for Networks Based on Attention-Reactive Interface",
+    "subtitle": "2009 · VINCI",
+    "keywords": "Lei Ren Lin Zhang Dongxing Teng Guozhong Dai Qian Li Conference Industrial AI 10.1007/978-1-4419-0312-9_5",
+    "url": "/research/?search=DOI-Wave:%20A%20Focus+Context%20Interaction%20Technique%20for%20Networks"
+  },{
+    "type": "论文",
+    "title": "DaisyViz: A Model-based User Interfaces Toolkit for Development of Interactive Information Visualization",
+    "subtitle": "2009 · VINCI",
+    "keywords": "Lei Ren Feng Tian Lin Zhang Guozhong Dai Conference Industrial AI 10.1007/978-1-4419-0312-9_14",
+    "url": "/research/?search=DaisyViz:%20A%20Model-based%20User%20Interfaces%20Toolkit%20for%20Developm"
+  }]

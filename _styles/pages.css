@@ -1,3 +1,4 @@
+@charset "UTF-8";
 .content-page,
 .research-page,
 .projects-page {
@@ -17,7 +18,7 @@
 .content-page .page-heading h1 {
   margin: 0 0 14px;
   font-size: 1.6rem;
-  font-weight: var(--regular);
+  font-weight: var(--bold);
   letter-spacing: 0;
   text-align: left;
   text-transform: none;
@@ -29,7 +30,7 @@
   color: var(--gray);
   font-size: 0.68em;
   font-weight: 700;
-  letter-spacing: 0;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 
@@ -61,6 +62,7 @@
 
 .blog-tools .search-box {
   width: min(100%, 620px);
+  margin: 0;
   margin-bottom: 16px;
 }
 
@@ -98,34 +100,391 @@
     padding: 20px 0;
   }
 }
-.learning-index {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
-  margin: 0 0 32px;
-  padding: 0;
-  list-style: none;
+/* =========================================================
+   OI Wiki Manual Layout (Persistent Left Outline + Center Article + Right TOC)
+   ========================================================= */
+[data-dark=false] .learning-wiki {
+  --wiki-accent: #2f6feb;
+  --wiki-h1: #475569;
+  --wiki-heading: #1e293b;
+  --wiki-body: #1f2937;
+  --wiki-nav: #334155;
+  --wiki-muted: #64748b;
+  --wiki-quote-bar: #d97706;
 }
 
-.learning-index li {
+[data-dark=true] .learning-wiki {
+  --wiki-accent: #6ea8fe;
+  --wiki-h1: #94a3b8;
+  --wiki-heading: #cbd5e1;
+  --wiki-body: #d5dbe5;
+  --wiki-nav: #cbd5e1;
+  --wiki-muted: #94a3b8;
+  --wiki-quote-bar: #e09f3e;
+}
+
+section[data-size=wide]:has(.learning-wiki) {
+  padding: 36px max(24px, (100% - 1340px) / 2) 64px;
+}
+
+.learning-wiki {
+  display: grid;
+  grid-template-columns: 13.5rem minmax(0, 1fr) 13rem;
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+  width: min(100%, 1280px);
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* Left Column: Always-visible Outline (左边大纲) */
+.learning-sidebar {
+  position: sticky;
+  top: 6.4rem;
+  max-height: calc(100vh - 7.5rem);
+  overflow-y: auto;
+}
+
+.learning-sidebar-title,
+.learning-toc-title {
+  margin: 0 0 12px;
+  padding: 0;
+  color: var(--wiki-heading);
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+.learning-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   margin: 0;
   padding: 0;
+  text-transform: none;
 }
 
-.learning-topics {
-  max-width: 52rem;
+.learning-nav a {
+  display: block;
+  padding: 6px 0;
+  color: var(--wiki-nav);
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.48;
+  text-decoration: none;
+  transition: color 0.15s ease;
 }
 
-.learning-topics h2 {
-  margin: 36px 0 12px;
-  font-size: 1.3rem;
+.learning-nav a:hover {
+  color: var(--wiki-accent);
+}
+
+.learning-nav a[aria-current=page] {
+  color: var(--wiki-accent);
+  font-weight: 600;
+}
+
+/* Center Column: Clean Borderless OI Wiki Article */
+.learning-article {
+  width: 100%;
+  min-width: 0;
+  max-width: 50rem;
+  min-height: 55vh;
+}
+
+.learning-article h1 {
+  margin: 0 0 24px;
+  padding: 0;
+  border: 0;
+  color: var(--wiki-h1);
+  font-size: clamp(1.75rem, 2.8vw, 2.15rem);
+  font-weight: 400;
   letter-spacing: 0;
+  line-height: 1.3;
+  text-align: left;
+  text-transform: none;
+  scroll-margin-top: 100px;
 }
 
-.learning-topics p {
-  margin: 10px 0;
-  line-height: 1.75;
+.learning-article h2 {
+  margin: 34px 0 14px;
+  padding: 0;
+  border: 0;
+  color: var(--wiki-heading);
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.38;
   text-align: left;
+  text-transform: none;
+  scroll-margin-top: 100px;
+}
+
+.learning-article h3 {
+  margin: 24px 0 10px;
+  padding: 0;
+  border: 0;
+  color: var(--wiki-heading);
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.42;
+  text-align: left;
+  text-transform: none;
+  scroll-margin-top: 100px;
+}
+
+.learning-article h4 {
+  margin: 18px 0 8px;
+  padding: 0;
+  border: 0;
+  color: var(--wiki-heading);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  scroll-margin-top: 100px;
+}
+
+.learning-article p,
+.learning-article li {
+  color: var(--wiki-body);
+  font-size: 0.97rem;
+  line-height: 1.85;
+  text-align: left;
+}
+
+.learning-article p {
+  margin: 14px 0;
+}
+
+.learning-article ol,
+.learning-article ul {
+  margin: 12px 0 18px;
+  padding-left: 1.4rem;
+}
+
+.learning-article li + li {
+  margin-top: 6px;
+}
+
+.learning-article a {
+  color: var(--wiki-accent);
+  text-decoration: none;
+}
+
+.learning-article a:hover {
+  text-decoration: underline;
+}
+
+.learning-empty {
+  color: var(--wiki-muted) !important;
+  font-size: 0.96rem !important;
+}
+
+/* OI Wiki-style Warm Left-Bar Blockquote */
+.learning-article blockquote {
+  margin: 16px 0 20px;
+  padding: 2px 0 2px 16px;
+  border: 0;
+  border-left: 3px solid var(--wiki-quote-bar);
+  border-radius: 0;
+  background: transparent;
+}
+
+.learning-article blockquote p,
+.learning-article blockquote li {
+  color: var(--wiki-body);
+}
+
+/* Code blocks + Copy Button in Learning Articles */
+.learning-article div.highlighter-rouge {
+  margin: 18px 0 24px;
+}
+
+.learning-article pre.highlight {
+  padding-right: 84px !important;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.learning-copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #e2e8f0;
+  font-family: var(--heading);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.learning-copy-btn:hover {
+  border-color: #7dd3fc;
+  color: #7dd3fc;
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.learning-copy-btn[data-copied=true] {
+  border-color: #34d399;
+  color: #6ee7b7;
+}
+
+/* Tables inside Learning Articles */
+.learning-article table {
+  width: 100%;
+  margin: 18px 0 24px;
+  border: 1px solid var(--surface-border);
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.learning-article th {
+  background: var(--surface);
+  color: var(--wiki-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.learning-article th,
+.learning-article td {
+  padding: 11px 14px;
+  border: 1px solid var(--surface-border);
+  line-height: 1.7;
+  vertical-align: top;
+}
+
+.learning-article td:first-child {
+  width: 26%;
+  font-weight: 600;
+  color: var(--wiki-heading);
+}
+
+/* Previous / Next Pager at Bottom */
+.learning-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-top: 52px;
+  padding-top: 20px;
+  border-top: 1px solid var(--light-gray);
+}
+
+.learning-pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-decoration: none !important;
+}
+
+.learning-pager-link small {
+  color: var(--wiki-muted);
+  font-size: 0.76rem;
+}
+
+.learning-pager-link strong {
+  color: var(--wiki-accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.learning-pager-link:hover strong {
+  text-decoration: underline;
+}
+
+.learning-pager-next {
+  margin-left: auto;
+  text-align: right;
+}
+
+/* Right Column: Always-visible In-Page TOC (右边小目录) */
+.learning-toc {
+  position: sticky;
+  top: 6.4rem;
+  max-height: calc(100vh - 7.5rem);
+  overflow-y: auto;
+}
+
+.learning-toc-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  text-transform: none;
+}
+
+.learning-toc-nav a {
+  display: block;
+  padding: 4px 0;
+  color: var(--wiki-nav);
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1.48;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.learning-toc-nav a.learning-toc-h3 {
+  padding-left: 14px;
+}
+
+.learning-toc-nav a.learning-toc-h4 {
+  padding-left: 28px;
+}
+
+.learning-toc-nav a:hover {
+  color: var(--wiki-accent);
+}
+
+.learning-toc-nav a[data-active] {
+  color: var(--wiki-accent);
+  font-weight: 600;
+}
+
+/* Medium screens: keep left outline persistent, hide right TOC below 1040px if tight, or keep 3-col down to 920px */
+@media (max-width: 960px) {
+  .learning-wiki {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: 28px;
+  }
+  .learning-toc {
+    display: none;
+  }
+}
+/* Small phones: keep left outline directly visible above article (never hidden behind a click) */
+@media (max-width: 680px) {
+  section[data-size=wide]:has(.learning-wiki) {
+    padding: 20px 18px 40px;
+  }
+  .learning-wiki {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .learning-sidebar {
+    position: static;
+    max-height: none;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--light-gray);
+  }
+  .learning-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+  }
+  .learning-article td:first-child {
+    width: auto;
+  }
 }
 
 /*# sourceMappingURL=pages.css.map */

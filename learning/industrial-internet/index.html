@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-dark="false">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工业互联网 | MetaIndux</title>
+<link rel="canonical" href="https://metaindux.github.io/learning/industrial-internet/">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta name="description" content="北京航空航天大学任磊教授 MetaIndux 团队，研究工业大模型、工业人工智能、工业智能体、具身智能与智能制造。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="工业互联网 | MetaIndux">
+<meta property="og:site_name" content="MetaIndux">
+<meta property="og:description" content="北京航空航天大学任磊教授 MetaIndux 团队，研究工业大模型、工业人工智能、工业智能体、具身智能与智能制造。">
+<meta property="og:url" content="https://metaindux.github.io/learning/industrial-internet/">
+<meta property="og:image" content="https://metaindux.github.io/images/background.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:title" content="工业互联网 | MetaIndux">
+<meta name="twitter:description" content="北京航空航天大学任磊教授 MetaIndux 团队，研究工业大模型、工业人工智能、工业智能体、具身智能与智能制造。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://metaindux.github.io/images/background.jpg">
+
+
+<meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  
+  "@type": "WebPage",
+  "isPartOf": { "@type": "WebSite", "name": "MetaIndux", "url": "https://metaindux.github.io/" },
+  
+  "name": "工业互联网 | MetaIndux",
+  "description": "北京航空航天大学任磊教授 MetaIndux 团队，研究工业大模型、工业人工智能、工业智能体、具身智能与智能制造。",
+  "inLanguage": "zh-CN",
+  "url": "https://metaindux.github.io/learning/industrial-internet/"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" href="https://metaindux.github.io/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;0,700;1,200;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles (loaded asynchronously since syntax blocks are rare) -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet" media="print" onload="this.media='all'; this.onload=null;">
+<noscript>
+  <link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+</noscript>
+
+<!-- single bundled stylesheet (replaces 46 separate _styles/*.css HTTP requests) -->
+<link href="/_styles/bundle.css?v=1796735771" rel="stylesheet">
+
+  <!-- third party scripts (pinned versions on jsDelivr to avoid unpkg 302 redirects) -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/mark.min.js" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/_scripts/anchors.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/dark-mode.js?v=1796735771"></script>
+
+  <script src="/_scripts/fetch-tags.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/pagination.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/search.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/site-search.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/table-wrap.js?v=1796735771" defer></script>
+
+  <script src="/_scripts/tooltip.js?v=1796735771" defer></script>
+
+
+</head>
+
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要内容 / Skip to content</a>
+    
+
+
+<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+  <a href="/" class="home" aria-label="MetaIndux 首页">
+    <span class="logo">
+      <img src="/images/logowhite.svg" alt="MetaIndux" width="96" height="67">
+    </span>
+    <span class="brand-text">
+      <strong>MetaIndux</strong>
+      <small>北航工业大模型团队</small>
+    </span>
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="展开或收起导航菜单">
+
+  <nav aria-label="主导航">
+    <a href="/" data-tooltip="团队首页 / Home">
+      Home
+    </a>
+    
+    
+      
+        
+        
+        <a href="/research/" data-tooltip="Publications and research topics">
+          Research
+        </a>
+      
+    
+      
+        
+        
+        <a href="/learning/" data-tooltip="实验室学习手册" aria-current="page">
+          Learning
+        </a>
+      
+    
+      
+        
+        
+        <a href="/projects/" data-tooltip="Research projects and funding">
+          Projects
+        </a>
+      
+    
+      
+        
+        
+        <a href="/team/" data-tooltip="About our team">
+          Team
+        </a>
+      
+    
+      
+        
+        
+        <a href="/publish/" data-tooltip="Books and publications">
+          Publish
+        </a>
+      
+    
+      
+        
+        
+        <a href="/contact/" data-tooltip="Email, address, and admissions">
+          Contact
+        </a>
+      
+    
+  </nav>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="切换深浅色模式 / Dark mode" aria-label="切换深浅色模式">
+</header>
+
+    <main id="main-content">
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="wide">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size>wide</size>
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="learning-wiki">
+  <aside class="learning-sidebar" aria-label="学习手册大纲">
+    <p class="learning-sidebar-title">学习手册</p>
+    <nav class="learning-nav" aria-label="学习手册目录">
+      <a href="/learning/">手册简介</a>
+      
+        <a href="/learning/llm-guide/">大模型使用教程</a>
+      
+        <a href="/learning/industrial-time-series/">工业时间序列</a>
+      
+        <a href="/learning/industrial-agents/">工业智能体</a>
+      
+        <a href="/learning/industrial-embodied-intelligence/">工业具身智能</a>
+      
+        <a href="/learning/physics-ai/">物理 AI</a>
+      
+        <a href="/learning/industrial-foundation-models/">工业大模型</a>
+      
+        <a href="/learning/industrial-software/">工业软件</a>
+      
+        <a href="/learning/industrial-internet/" aria-current="page">工业互联网</a>
+      
+    </nav>
+  </aside>
+
+  <article class="learning-article" id="page-top">
+    <h1>工业互联网</h1>
+
+    
+    
+      <div class="learning-prose">
+        <p class="learning-empty">本章待补充。</p>
+      </div>
+    
+
+    
+    <nav class="learning-pager" aria-label="章节翻页">
+      
+        <a class="learning-pager-link learning-pager-prev" href="/learning/industrial-software/">
+          <small>← 上一页</small>
+          <strong>工业软件</strong>
+        </a>
+      
+      
+    </nav>
+    
+  </article>
+
+  <aside class="learning-toc" aria-label="本页目录">
+    <p class="learning-toc-title">目录</p>
+    <nav class="learning-toc-nav">
+      <a href="#page-top" data-active>工业互联网</a>
+    </nav>
+  </aside>
+</div>
+<script src="/learning/menu.js?v=1796735771" defer></script>
+  </section>
+
+
+    </main>
+    <button type="button" class="back-to-top" aria-label="返回页面顶部" title="返回顶部">
+      <i class="icon fa-solid fa-arrow-up"></i>
+    </button>
+    <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="footer-title" href="/">
+        <strong>MetaIndux</strong>
+        <span>北航任磊教授团队</span>
+      </a>
+      <p>北京航空航天大学 · 工业大模型、工业智能体、具身智能与智能制造</p>
+      <p class="footer-address">北京市海淀区学院路37号北京航空航天大学新主楼F座</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="/">首页 Home</a>
+      <a href="/research/">研究成果 Research</a>
+      <a href="/learning/">学习手册 Learning</a>
+      <a href="/projects/">科研项目 Projects</a>
+      <a href="/team/">团队成员 Team</a>
+      <a href="/publish/">出版物 Publish</a>
+      <a href="/contact/">联系招生 Contact</a>
+    </nav>
+
+    <div class="footer-meta">
+      <div class="footer-links">
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="mailto:metaindux@163.com" data-tooltip="Email" data-style="bare" aria-label="Email">
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://orcid.org/0000-0001-8713-9213" data-tooltip="ORCID" data-style="bare" aria-label="ORCID">
+      <i class="icon fa-brands fa-orcid"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://scholar.google.com/citations?user=BcSIgFEAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+      <i class="icon fa-brands fa-google-scholar"></i>
+      
+    </a>
+  </div>
+
+
+        
+          
+          
+          
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://github.com/MetaIndux" data-tooltip="GitHub" data-style="bare" aria-label="GitHub">
+      <i class="icon fa-brands fa-github"></i>
+      
+    </a>
+  </div>
+
+
+        
+      </div>
+      <p class="footer-copy">
+        © 2026 MetaIndux · Beihang University
+      </p>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
