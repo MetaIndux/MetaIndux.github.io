@@ -3,11 +3,13 @@
     type="text"
     class="search-input"
     oninput="onSearchInput(this)"
-    placeholder="Search items on this page"
+    aria-label="筛选本页内容"
+    placeholder="输入标题、作者、期刊/会议或关键词筛选论文 / Filter publications..."
   />
   <button
+    type="button"
     disabled
-    data-tooltip="Clear search"
+    data-tooltip="清除筛选 / Clear search"
     aria-label="clear search"
     onclick="onSearchClear()"
   >

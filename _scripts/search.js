@@ -11,26 +11,24 @@
   // results info box element
   const infoBoxSelector = ".search-info";
   // tags element
-  const tagSelector = ".tag";
+  const tagSelector = ".tag:not([data-clear-filter])";
 
   // split search query into terms, phrases, and tags
   const splitQuery = (query) => {
-    // split into parts, preserve quotes
     const parts = query.match(/"[^"]*"|\S+/g) || [];
-
-    // bins
     const terms = [];
     const phrases = [];
     const tags = [];
 
-    // put parts into bins
     for (let part of parts) {
       if (part.startsWith('"')) {
         part = part.replaceAll('"', "").trim();
         if (part.startsWith("tag:"))
           tags.push(normalizeTag(part.replace(/tag:\s*/, "")));
-        else phrases.push(part.toLowerCase());
-      } else terms.push(part.toLowerCase());
+        else if (part) phrases.push(part.toLowerCase());
+      } else {
+        terms.push(part.toLowerCase());
+      }
     }
 
     return { terms, phrases, tags };
@@ -43,28 +41,31 @@
   // get data attribute contents of element and children
   const getAttr = (element, attr) =>
     [element, ...element.querySelectorAll(`[data-${attr}]`)]
-      .map((element) => element.dataset[attr])
+      .map((el) => el.dataset[attr] || "")
       .join(" ");
 
   // determine if element should show up in results based on query
   const elementMatches = (element, { terms, phrases, tags }) => {
-    // tag elements within element
     const tagElements = [...element.querySelectorAll(".tag")];
+    const extraTags = (element.dataset.tags || "")
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean)
+      .map(normalizeTag);
 
-    // check if text content exists in element
-    const hasText = (string) =>
-      (
-        element.innerText +
-        getAttr(element, "tooltip") +
-        getAttr(element, "search")
-      )
-        .toLowerCase()
-        .includes(string);
-    // check if text matches a tag in element
+    const searchableText = (
+      element.innerText +
+      " " +
+      getAttr(element, "tooltip") +
+      " " +
+      getAttr(element, "search")
+    ).toLowerCase();
+
+    const hasText = (string) => searchableText.includes(string);
     const hasTag = (string) =>
+      extraTags.includes(string) ||
       tagElements.some((tag) => normalizeTag(tag.innerText) === string);
 
-    // match logic
     return (
       (terms.every(hasText) || !terms.length) &&
       (phrases.some(hasText) || !phrases.length) &&
@@ -73,60 +74,93 @@
   };
 
   // loop through elements, hide/show based on query, and return results info
-  const filterElements = (parts) => {
-    let elements = document.querySelectorAll(elementSelector);
+  const filterElements = (parts, hasQuery) => {
+    const elements = [...document.querySelectorAll(elementSelector)];
+    const paginatedElements = elements.filter((el) =>
+      el.hasAttribute("data-pagination-item")
+    );
+    const featuredSection = document.querySelector(".featured-publications");
+    const featuredElements = elements.filter((el) =>
+      el.hasAttribute("data-featured-item")
+    );
 
-    // results info
-    let x = 0;
-    let n = elements.length;
-    let tags = parts.tags;
+    let mainMatches = 0;
+    let featuredMatches = 0;
 
-    // filter elements
     for (const element of elements) {
-      if (elementMatches(element, parts)) {
-        element.dataset.searchMatch = "true";
-        element.hidden = false;
-        x++;
-      } else {
-        element.dataset.searchMatch = "false";
-        element.hidden = true;
+      const matched = elementMatches(element, parts);
+      element.dataset.searchMatch = matched ? "true" : "false";
+      element.hidden = !matched;
+
+      if (matched) {
+        if (element.hasAttribute("data-featured-item")) featuredMatches++;
+        else mainMatches++;
       }
     }
 
-    return [x, n, tags];
+    // Hide featured section automatically when filtering produces 0 featured matches
+    if (featuredSection) {
+      featuredSection.hidden = hasQuery && featuredMatches === 0;
+    }
+
+    // Update year group counts dynamically
+    document.querySelectorAll("[data-pagination-group]").forEach((group) => {
+      const total = Number(group.dataset.totalCount) || 0;
+      const countLabel = group.querySelector("[data-year-count]");
+      if (!countLabel || !total) return;
+      if (!hasQuery) {
+        countLabel.textContent = `${total} publications`;
+      } else {
+        const matchedInGroup = group.querySelectorAll(
+          '[data-pagination-item][data-search-match="true"]'
+        ).length;
+        countLabel.textContent = `${matchedInGroup} / ${total} publications`;
+      }
+    });
+
+    const totalPool = paginatedElements.length || elements.length;
+    const matchedCount = paginatedElements.length
+      ? mainMatches || featuredMatches
+      : mainMatches;
+
+    const emptyState = document.querySelector(".publication-empty");
+    if (emptyState) {
+      emptyState.hidden = !(hasQuery && mainMatches === 0 && featuredMatches === 0);
+    }
+
+    return [matchedCount, totalPool, parts.tags];
   };
 
   // highlight search terms
   const highlightMatches = async ({ terms, phrases }) => {
-    // make sure Mark library available
     if (typeof Mark === "undefined") return;
-
-    // reset
     new Mark(document.body).unmark();
+    if (!terms.length && !phrases.length) return;
 
-    // limit number of highlights to avoid slowdown
     let counter = 0;
     const filter = () => counter++ < 100;
 
-    // highlight terms and phrases
     new Mark(elementSelector)
       .mark(terms, { separateWordSearch: true, filter })
       .mark(phrases, { separateWordSearch: false, filter });
   };
 
   // update search box based on query
-  const updateSearchBox = (query = "") => {
+  const updateSearchBox = (query = "", syncValue = true) => {
     const boxes = document.querySelectorAll(searchBoxSelector);
 
     for (const box of boxes) {
       const input = box.querySelector("input");
       const button = box.querySelector("button");
       const icon = box.querySelector("button i");
-      input.value = query;
-      icon.className = input.value.length
-        ? "icon fa-solid fa-xmark"
-        : "icon fa-solid fa-magnifying-glass";
-      button.disabled = input.value.length ? false : true;
+      if (syncValue && input) input.value = query;
+      const active = Boolean((input?.value || query).length);
+      if (icon) {
+        icon.className = active
+          ? "icon fa-solid fa-xmark"
+          : "icon fa-solid fa-magnifying-glass";
+      }
+      if (button) button.disabled = !active;
     }
   };
 
@@ -135,40 +169,41 @@
     const boxes = document.querySelectorAll(infoBoxSelector);
 
     if (query.trim()) {
-      // show all info boxes
-      boxes.forEach((info) => (info.style.display = ""));
-
-      // info template
-      let info = "";
-      info += `Showing ${x.toLocaleString()} of ${n.toLocaleString()} results<br>`;
-      info += "<a href='./'>Clear search</a>";
-
-      // set info HTML string
-      boxes.forEach((el) => (el.innerHTML = info));
-    }
-    // if nothing searched
-    else {
-      // hide all info boxes
-      boxes.forEach((info) => (info.style.display = "none"));
+      boxes.forEach((info) => {
+        info.style.display = "";
+        info.innerHTML =
+          `<span>当前筛选结果：<strong>${x.toLocaleString()}</strong> / ${n.toLocaleString()} 篇</span>` +
+          `<button type="button" class="search-clear-link" onclick="onSearchClear()">清除筛选 Clear</button>`;
+      });
+    } else {
+      boxes.forEach((info) => {
+        info.style.display = "none";
+        info.innerHTML = "";
+      });
     }
   };
 
   // update tags based on query
   const updateTags = (query) => {
+    const hasQuery = Boolean(query.trim());
     const { tags } = splitQuery(query);
     document.querySelectorAll(tagSelector).forEach((tag) => {
-      // set active if tag is in query
       if (tags.includes(normalizeTag(tag.innerText)))
         tag.setAttribute("data-active", "");
       else tag.removeAttribute("data-active");
     });
+    document.querySelectorAll("[data-clear-filter]").forEach((resetBtn) => {
+      if (!hasQuery) resetBtn.setAttribute("data-active", "");
+      else resetBtn.removeAttribute("data-active");
+    });
   };
 
   // run search with query
-  const runSearch = (query = "", preservePage = false) => {
+  const runSearch = (query = "", preservePage = false, syncInput = true) => {
+    const hasQuery = Boolean(query.trim());
     const parts = splitQuery(query);
-    const [x, n] = filterElements(parts);
-    updateSearchBox(query);
+    const [x, n] = filterElements(parts, hasQuery);
+    updateSearchBox(query, syncInput);
     updateInfoBox(query, x, n);
     updateTags(query);
     highlightMatches(parts);
@@ -180,21 +215,22 @@
   // update url based on query
   const updateUrl = (query = "") => {
     const url = new URL(window.location);
-    let params = new URLSearchParams(url.search);
-    params.set("search", query);
+    const params = new URLSearchParams(url.search);
+    if (query.trim()) params.set("search", query);
+    else params.delete("search");
+    params.delete("page");
     url.search = params.toString();
-    window.history.replaceState(null, null, url);
+    window.history.replaceState(null, "", url);
   };
 
   // search based on url param
   const searchFromUrl = () => {
     const query =
       new URLSearchParams(window.location.search).get("search") || "";
-    runSearch(query, true);
+    runSearch(query, true, true);
   };
 
-  // return func that runs after delay
-  const debounce = (callback, delay = 250) => {
+  const debounce = (callback, delay = 160) => {
     let timeout;
     return (...args) => {
       window.clearTimeout(timeout);
@@ -202,21 +238,43 @@
     };
   };
 
-  // when user types into search box
-  const debouncedRunSearch = debounce(runSearch, 1000);
+  const debouncedRunSearch = debounce((value) => {
+    runSearch(value, false, false);
+  }, 160);
+
   window.onSearchInput = (target) => {
+    updateSearchBox(target.value, false);
     debouncedRunSearch(target.value);
     updateUrl(target.value);
   };
 
-  // when user clears search box with button
   window.onSearchClear = () => {
-    runSearch();
-    updateUrl();
+    runSearch("", false, true);
+    updateUrl("");
   };
 
-  // after page loads
+  // Intercept tag clicks on pages that already have a search-box for instant zero-reload filtering
+  document.addEventListener("click", (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      return;
+    }
+    const tagLink = event.target.closest("a.tag[href*='search=']");
+    if (!tagLink || !document.querySelector(searchBoxSelector)) return;
+
+    const targetUrl = new URL(tagLink.href, window.location.origin);
+    if (targetUrl.pathname !== window.location.pathname) return;
+
+    event.preventDefault();
+    if (tagLink.hasAttribute("data-active")) {
+      window.onSearchClear();
+    } else {
+      const nextQuery = targetUrl.searchParams.get("search") || "";
+      updateUrl(nextQuery);
+      runSearch(nextQuery, false, true);
+    }
+  });
+
+  window.addEventListener("DOMContentLoaded", searchFromUrl);
   window.addEventListener("load", searchFromUrl);
-  // after tags load
   window.addEventListener("tagsfetched", searchFromUrl);
 }

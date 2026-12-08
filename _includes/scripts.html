@@ -1,10 +1,10 @@
-<!-- third party scripts -->
-<script src="https://unpkg.com/@popperjs/core@2" defer></script>
-<script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
+<!-- third party scripts (pinned versions on jsDelivr to avoid unpkg 302 redirects) -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/mark.min.js" defer></script>
 
 <!-- include all js in scripts folder -->
 {% assign scripts = site.static_files | where_exp: "file", "file.path contains '/_scripts'" %}
 {% for script in scripts %}
-  <script src="{{ script.path | relative_url }}?v={{ site.time | date: "%s" }}"></script>
+  <script src="{{ script.path | relative_url }}?v={{ site.time | date: "%s" }}"{% unless script.path contains 'dark-mode.js' %} defer{% endunless %}></script>
 {% endfor %}

@@ -1,0 +1,83 @@
+---
+layout: default
+---
+{% include section.html size="wide" %}
+{% assign chapters = site.pages | where_exp: "item", "item.learning_order" | sort: "learning_order" %}
+
+{% assign nav_sequence = "" | split: "" %}
+{% assign home_entry = site.pages | where: "url", "/learning/" | first %}
+{% if home_entry %}
+  {% assign nav_sequence = nav_sequence | push: home_entry %}
+{% endif %}
+{% for ch in chapters %}
+  {% assign nav_sequence = nav_sequence | push: ch %}
+{% endfor %}
+
+{% assign prev_item = nil %}
+{% assign next_item = nil %}
+{% for item in nav_sequence %}
+  {% if item.url == page.url %}
+    {% assign prev_index = forloop.index0 | minus: 1 %}
+    {% assign next_index = forloop.index0 | plus: 1 %}
+    {% if prev_index >= 0 %}
+      {% assign prev_item = nav_sequence[prev_index] %}
+    {% endif %}
+    {% if next_index < nav_sequence.size %}
+      {% assign next_item = nav_sequence[next_index] %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+<div class="learning-wiki">
+  <aside class="learning-sidebar" aria-label="学习手册大纲">
+    <p class="learning-sidebar-title">学习手册</p>
+    <nav class="learning-nav" aria-label="学习手册目录">
+      <a href="{{ '/learning/' | relative_url }}"{% if page.url == '/learning/' %} aria-current="page"{% endif %}>手册简介</a>
+      {% for chapter in chapters %}
+        <a href="{{ chapter.url | relative_url }}"{% if page.url == chapter.url %} aria-current="page"{% endif %}>{{ chapter.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </aside>
+
+  <article class="learning-article" id="page-top">
+    <h1>{{ page.heading | default: page.title | escape }}</h1>
+
+    {% assign article_text = content | strip_html | strip %}
+    {% if article_text == empty %}
+      <div class="learning-prose">
+        <p class="learning-empty">本章待补充。</p>
+      </div>
+    {% else %}
+      <div class="learning-prose">
+        {{ content }}
+      </div>
+    {% endif %}
+
+    {% if prev_item or next_item %}
+    <nav class="learning-pager" aria-label="章节翻页">
+      {% if prev_item %}
+        <a class="learning-pager-link learning-pager-prev" href="{{ prev_item.url | relative_url }}">
+          <small>&larr; 上一页</small>
+          <strong>{{ prev_item.heading | default: prev_item.title | escape }}</strong>
+        </a>
+      {% else %}
+        <span></span>
+      {% endif %}
+      {% if next_item %}
+        <a class="learning-pager-link learning-pager-next" href="{{ next_item.url | relative_url }}">
+          <small>下一页 &rarr;</small>
+          <strong>{{ next_item.heading | default: next_item.title | escape }}</strong>
+        </a>
+      {% endif %}
+    </nav>
+    {% endif %}
+  </article>
+
+  <aside class="learning-toc" aria-label="本页目录">
+    <p class="learning-toc-title">目录</p>
+    <nav class="learning-toc-nav">
+      <a href="#page-top" data-active>{{ page.heading | default: page.title | escape }}</a>
+    </nav>
+  </aside>
+</div>
+<script src="{{ '/learning/menu.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

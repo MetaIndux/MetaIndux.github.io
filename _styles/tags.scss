@@ -6,29 +6,44 @@
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   max-width: 100%;
   margin: 20px 0;
 }
 
 .tag {
+  display: inline-flex;
+  align-items: center;
   max-width: 100%;
   margin: 0;
-  padding: 5px 10px;
+  padding: 5px 11px;
+  border: 1px solid var(--surface-border);
   border-radius: 999px;
-  background: var(--secondary);
-  color: var(--text);
+  background: var(--tag-bg);
+  color: var(--dark-gray);
+  font-size: 0.8rem;
+  font-weight: var(--semi-bold);
+  line-height: 1.35;
   text-decoration: none;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  transition: background var(--transition), color var(--transition);
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .tag:hover {
-  background: var(--light-gray);
+  border-color: var(--primary);
+  background: var(--tag-hover);
+  color: var(--primary);
 }
 
 .tag[data-active] {
-  background: var(--light-gray);
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.tag[data-active]:hover {
+  color: #ffffff;
+  opacity: 0.92;
 }

@@ -23,3 +23,45 @@
 .anchor:hover {
   color: var(--text) !important;
 }
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 26px;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--surface-border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: 0 6px 18px var(--overlay);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease, border-color var(--transition), background var(--transition);
+}
+
+.back-to-top[data-visible="true"] {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .back-to-top {
+    right: 16px;
+    bottom: 18px;
+    width: 38px;
+    height: 38px;
+  }
+}

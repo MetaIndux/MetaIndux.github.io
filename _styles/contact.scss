@@ -2,80 +2,124 @@
 ---
 
 .contact-page {
-  width: min(100%, 1080px);
+  width: min(100%, 1120px);
   margin: 0 auto;
   text-align: left;
 }
 
 .contact-heading {
-  margin-bottom: 42px;
-  padding-bottom: 28px;
+  margin-bottom: 34px;
+  padding-bottom: 26px;
   border-bottom: 1px solid var(--light-gray);
-}
-
-.contact-heading h1 {
-  margin-bottom: 12px;
-  text-align: left;
-}
-
-.contact-heading p {
-  margin: 0;
-  color: var(--gray);
-  font-size: 1.08rem;
 }
 
 .contact-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
-  gap: 48px;
-  margin-bottom: 48px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.contact-card {
+  padding: 24px 26px !important;
+  border: 1px solid var(--surface-border);
+  border-radius: 10px;
+  background: var(--surface) !important;
+}
+
+.contact-page section {
+  padding: 0;
+  background: transparent;
 }
 
 .contact-page section h2 {
-  margin: 0 0 16px;
-  font-size: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--surface-border);
+  font-size: 1.28rem;
+  font-weight: 700;
   letter-spacing: 0;
   text-align: left;
   text-transform: none;
 }
 
+.contact-page section h2 span[lang="en"],
+.contact-page section h2 small[lang="en"] {
+  color: var(--gray);
+  font-size: 0.72em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
 .contact-page section p {
+  margin: 0;
+  color: var(--dark-gray);
   line-height: 1.7;
   text-align: left;
 }
 
+.contact-card p a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-card .icon {
+  margin-right: 6px;
+  color: var(--primary);
+}
+
 .contact-laboratories {
-  padding: 38px 0;
-  border-top: 1px solid var(--light-gray);
+  margin-bottom: 36px;
+  padding: 26px 28px !important;
+  border: 1px solid var(--surface-border);
+  border-radius: 10px;
+  background: var(--surface) !important;
 }
 
 .contact-laboratories ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 40px;
+  gap: 12px 36px;
   margin: 0;
-  padding-left: 1.3rem;
+  padding-left: 1.25rem;
 }
 
 .contact-laboratories li {
-  line-height: 1.55;
+  color: var(--dark-gray);
+  line-height: 1.58;
 }
 
 .contact-admissions {
-  margin-top: 12px;
-  padding: 40px 44px;
-  border-top: 6px solid #37c8ff;
-  background: #083b6f;
+  padding: 36px 40px !important;
+  border-radius: 12px;
+  border-top: 5px solid #38bdf8;
+  background: linear-gradient(160deg, #083b6f 0%, #062b52 100%) !important;
   color: #ffffff;
 }
 
 .contact-admissions > span {
-  display: block;
-  margin-bottom: 8px;
-  color: #77d9ff;
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0;
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 2px 9px;
+  border-radius: 4px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #7dd3fc;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.contact-page .contact-admissions h2 {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.contact-page .contact-admissions h2 small[lang="en"] {
+  color: rgba(186, 230, 253, 0.82);
 }
 
 .contact-page .contact-admissions h2,
@@ -84,33 +128,40 @@
   color: #ffffff;
 }
 
-.contact-page .contact-admissions .contact-admissions-lead {
-  margin: 0 0 8px;
-  font-family: var(--heading);
-  font-size: 1.35rem;
-  font-weight: 800;
+.contact-page .contact-admissions p + p {
+  margin-top: 10px;
 }
 
-.contact-page .contact-admissions p:last-child {
-  margin-bottom: 0;
+.contact-page .contact-admissions .contact-admissions-lead {
+  margin: 0 0 10px;
+  font-family: var(--heading);
+  font-size: 1.32rem;
+  font-weight: 700;
 }
 
 .contact-page .contact-admissions a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+  font-weight: 600;
   text-decoration: none;
 }
 
-@media (max-width: 700px) {
+.contact-page .contact-admissions a:hover {
+  color: #7dd3fc;
+  border-bottom-color: #7dd3fc;
+}
+
+@media (max-width: 720px) {
   .contact-grid,
   .contact-laboratories ul {
     grid-template-columns: 1fr;
   }
 
-  .contact-grid {
-    gap: 26px;
+  .contact-card,
+  .contact-laboratories {
+    padding: 22px 20px !important;
   }
 
   .contact-admissions {
-    padding: 30px 24px;
+    padding: 28px 22px !important;
   }
 }

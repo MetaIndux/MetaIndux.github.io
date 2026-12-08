@@ -16,19 +16,30 @@
 }
 
 .book-cover-link {
+  display: block;
   align-self: start;
   width: 100%;
-  aspect-ratio: 2 / 3;
-  background: #f2f3f4;
+  aspect-ratio: 1 / 1.414;
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  background: var(--surface);
+  box-shadow: 0 8px 20px var(--overlay);
   text-decoration: none;
   overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.book-cover-link:hover {
+  transform: translateY(-2px);
 }
 
 .book-cover-link img {
+  display: block;
   width: 100%;
   height: 100%;
   border-radius: 0;
-  object-fit: cover;
+  object-fit: contain;
+  background: #ffffff;
 }
 
 .book-cover-typeset {
@@ -40,25 +51,27 @@
   border-top: 9px solid #c82127;
   background: #f4f1eb;
   color: #1d252c;
+  text-align: left;
 }
 
 .book-cover-typeset > span {
-  margin-bottom: 42px;
+  margin-bottom: 34px;
   color: #c82127;
   font-size: 0.72rem;
   font-weight: 800;
+  letter-spacing: 0.05em;
 }
 
 .book-cover-typeset strong {
   font-family: var(--heading);
-  font-size: 1.28rem;
+  font-size: 1.2rem;
   line-height: 1.3;
 }
 
 .book-cover-typeset small {
-  margin-top: 14px;
+  margin-top: 12px;
   color: #59636b;
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   line-height: 1.45;
 }
 
@@ -66,6 +79,7 @@
   margin-top: auto;
   font-size: 0.74rem;
   font-style: normal;
+  font-weight: 600;
 }
 
 .book-content {
@@ -75,7 +89,8 @@
 .book-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 16px;
+  align-items: center;
+  gap: 8px 12px;
   margin-bottom: 10px;
   color: var(--gray);
   font-family: var(--code);
@@ -84,11 +99,19 @@
   text-transform: uppercase;
 }
 
+.book-meta span:first-child {
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: var(--tag-bg);
+  color: var(--primary);
+}
+
 .publication-book h2 {
   margin: 0;
   padding: 0;
   border: 0;
-  font-size: 1.3rem;
+  font-size: 1.32rem;
+  font-weight: 700;
   letter-spacing: 0;
   line-height: 1.4;
   text-transform: none;
@@ -117,13 +140,15 @@
 }
 
 .book-authors {
-  margin: 15px 0 0;
+  margin: 14px 0 0;
+  color: var(--text);
   font-weight: var(--semi-bold);
 }
 
 .book-description {
-  margin: 16px 0;
-  line-height: 1.7;
+  margin: 14px 0;
+  color: var(--dark-gray);
+  line-height: 1.72;
 }
 
 .book-details {
@@ -131,6 +156,10 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px 24px;
   margin: 18px 0;
+  padding: 14px 16px;
+  border: 1px solid var(--surface-border);
+  border-radius: 8px;
+  background: var(--surface);
 }
 
 .book-details div {
@@ -145,18 +174,22 @@
 
 .book-details dd {
   margin: 3px 0 0;
+  font-weight: 500;
   overflow-wrap: anywhere;
 }
 
 .book-source {
-  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
   font-weight: var(--bold);
   text-decoration: none;
 }
 
 @media (max-width: 650px) {
   .publication-book {
-    grid-template-columns: 120px minmax(0, 1fr);
+    grid-template-columns: 128px minmax(0, 1fr);
     gap: 20px;
     padding: 26px 0;
   }
@@ -166,12 +199,12 @@
   }
 
   .book-cover-typeset > span {
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     font-size: 0.58rem;
   }
 
   .book-cover-typeset strong {
-    font-size: 0.85rem;
+    font-size: 0.82rem;
   }
 
   .book-cover-typeset small,
@@ -184,12 +217,12 @@
   }
 }
 
-@media (max-width: 430px) {
+@media (max-width: 450px) {
   .publication-book {
     grid-template-columns: 1fr;
   }
 
   .book-cover-link {
-    width: 150px;
+    width: 160px;
   }
 }

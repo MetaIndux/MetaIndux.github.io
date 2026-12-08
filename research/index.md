@@ -9,7 +9,7 @@ nav:
 
 <div class="research-page">
   <div class="research-heading page-heading">
-    <h1>研究成果 <span lang="en">Research & Publications</span></h1>
+    <h1>研究成果 <span lang="en">Research &amp; Publications</span></h1>
     <p>研究方向涵盖工业大模型与工业智能体、工业互联网与工业软件、工业时序智能、具身智能。</p>
     <p class="page-intro-en" lang="en">Our research spans industrial foundation models and agents, industrial Internet and software, industrial time-series intelligence, and embodied intelligence.</p>
 
@@ -29,7 +29,8 @@ nav:
   <section class="publication-tools" aria-label="论文筛选">
     {% include search-box.html %}
     <div class="publication-filter-tags">
-      {% assign filters = "Journal,Conference,Preprint,Foundation Models,Industrial Agents,Industrial Time Series,Industrial Internet & Edge,Industrial Software & Control,Knowledge & Decision Intelligence,Smart Manufacturing" | split: "," %}
+      <button type="button" class="tag tag-reset" data-clear-filter data-active onclick="onSearchClear()">全部 All</button>
+      {% assign filters = "Journal,Conference,Preprint,Foundation Models,Industrial Agents,Industrial AI,Industrial Time Series,Industrial Internet & Edge,Industrial Software & Control,Knowledge & Decision Intelligence,Smart Manufacturing" | split: "," %}
       {% for filter in filters %}
       <a href="{{ page.dir | relative_url }}?search=&quot;tag: {{ filter }}&quot;" class="tag">{{ filter }}</a>
       {% endfor %}
@@ -46,9 +47,14 @@ nav:
 
     <div class="featured-publication-list">
       {% for publication in featured_publications %}
-      <article class="publication-item featured-publication">
+      <article
+        class="publication-item featured-publication"
+        data-featured-item
+        data-tags="{{ publication.type | xml_escape }}"
+        data-search="{{ publication.title | xml_escape }} {{ publication.title_en | xml_escape }} {{ publication.type | xml_escape }} {{ publication.venue | xml_escape }}"
+      >
         <div class="publication-meta">
-          <span>{{ publication.type }}</span>
+          <span class="publication-type-badge">{{ publication.type }}</span>
           <span>{{ publication.year }}</span>
         </div>
 
@@ -74,6 +80,9 @@ nav:
         {% endif %}
 
         <div class="publication-records">
+          {% if publication.detail_url %}
+          <a class="record-detail" href="{{ publication.detail_url | relative_url }}">中文导读</a>
+          {% endif %}
           {% if publication.doi %}
           <a href="https://doi.org/{{ publication.doi }}">DOI</a>
           {% endif %}
@@ -91,16 +100,21 @@ nav:
   {% endif %}
   {% assign publications_by_year = publications | group_by: "year" %}
 
-  <div class="publication-results" data-pagination="research-publications" data-page-size="10">
+  <div class="publication-results" data-pagination="research-publications" data-page-size="12">
     {% for year in publications_by_year %}
-    <section class="publication-year" data-pagination-group>
-      <h2>{{ year.name }} <span>{{ year.items.size }} publications</span></h2>
+    <section class="publication-year" data-pagination-group data-total-count="{{ year.items.size }}">
+      <h2>{{ year.name }} <span data-year-count>{{ year.items.size }} publications</span></h2>
 
       <div class="publication-list">
         {% for publication in year.items %}
-        <article class="publication-item" data-pagination-item data-search="{{ publication.title | xml_escape }} {{ publication.publisher | xml_escape }} {{ publication.venue | xml_escape }}">
+        <article
+          class="publication-item"
+          data-pagination-item
+          data-tags="{{ publication.type | xml_escape }}"
+          data-search="{{ publication.title | xml_escape }} {{ publication.publisher | xml_escape }} {{ publication.venue | xml_escape }}"
+        >
           <div class="publication-meta">
-            <span>{{ publication.type }}</span>
+            <span class="publication-type-badge">{{ publication.type }}</span>
             <span>{{ publication.year }}</span>
             {% if publication.citation_count %}
               <span>{{ publication.citation_count }} citations</span>
@@ -126,6 +140,9 @@ nav:
           {% endif %}
 
           <div class="publication-records">
+            {% if publication.detail_url %}
+            <a class="record-detail" href="{{ publication.detail_url | relative_url }}">中文导读</a>
+            {% endif %}
             {% if publication.doi %}
             <a href="https://doi.org/{{ publication.doi }}">DOI</a>
             {% endif %}
@@ -144,6 +161,11 @@ nav:
       </div>
     </section>
     {% endfor %}
+  </div>
+
+  <div class="publication-empty" hidden>
+    <p>未检索到符合当前筛选条件的论文条目。</p>
+    <button type="button" class="button" onclick="onSearchClear()">清除筛选条件 / Show all</button>
   </div>
 
   <div class="pagination" data-pagination-controls="research-publications" aria-label="Research pagination"></div>

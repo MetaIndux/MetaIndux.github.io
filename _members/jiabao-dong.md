@@ -10,5 +10,5 @@ image: /images/people/董家宝助理研究员.png
 aliases:
   - Jiabao Dong
 links:
-  external: https://news.buaa.edu.cn/info/1002/67460.htm
+  news: https://news.buaa.edu.cn/info/1002/67460.htm
 ---

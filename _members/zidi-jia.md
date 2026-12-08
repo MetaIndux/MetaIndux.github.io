@@ -10,5 +10,5 @@ image: /images/people/贾子翟助理教授.png
 aliases:
   - Zidi Jia
 links:
-  external: https://www.researchgate.net/profile/Zidi-Jia
+  researchgate: https://www.researchgate.net/profile/Zidi-Jia
 ---

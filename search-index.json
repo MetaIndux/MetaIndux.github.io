@@ -1,0 +1,138 @@
+---
+layout: null
+sitemap: false
+permalink: /search-index.json
+---
+[
+  {
+    "type": "页面",
+    "title": "研究成果与学术论文 Research & Publications",
+    "subtitle": "工业大模型、工业智能体、工业时序智能与智能制造论文检索",
+    "keywords": "research publications papers 论文 成果 期刊 会议 预印本",
+    "url": {{ '/research/' | relative_url | jsonify }}
+  },
+  {
+    "type": "手册",
+    "title": "实验室学习手册 Learning Handbook",
+    "subtitle": "大模型使用教程与七个研究方向学习目录",
+    "keywords": "learning wiki handbook 学习手册 教程 工业时间序列 工业智能体 工业具身智能 物理AI 工业大模型 工业软件 工业互联网",
+    "url": {{ '/learning/' | relative_url | jsonify }}
+  }
+  {%- assign learning_pages = site.pages | where_exp: "item", "item.learning_order" | sort: "learning_order" -%}
+  {%- for lp in learning_pages -%}
+    {%- assign lp_body = lp.content | strip_html | normalize_whitespace | truncate: 220, '' -%}
+  ,{
+    "type": "手册",
+    "title": {{ lp.heading | default: lp.title | jsonify }},
+    "subtitle": {{ lp.description | default: '实验室学习手册章节' | jsonify }},
+    "keywords": {{ lp_body | jsonify }},
+    "url": {{ lp.url | relative_url | jsonify }}
+  }
+  {%- endfor -%},
+  {
+    "type": "页面",
+    "title": "科研项目与基金 Projects & Funding",
+    "subtitle": "国家重点研发计划、国家杰出青年科学基金、自然科学基金与重大专项",
+    "keywords": "projects grants funding nsfc 项目 基金 重点研发 杰青",
+    "url": {{ '/projects/' | relative_url | jsonify }}
+  },
+  {
+    "type": "页面",
+    "title": "团队成员 Team",
+    "subtitle": "教师、研究人员、博士生、硕士生与毕业成员主页",
+    "keywords": "team members people faculty phd master alumni 成员 导师 博士 硕士",
+    "url": {{ '/team/' | relative_url | jsonify }}
+  },
+  {
+    "type": "页面",
+    "title": "出版物 Books & Publications",
+    "subtitle": "工业人工智能、工业互联网专著与教材",
+    "keywords": "books publish textbook monograph 专著 教材 出版物 书籍",
+    "url": {{ '/publish/' | relative_url | jsonify }}
+  },
+  {
+    "type": "页面",
+    "title": "联系我们与实验室招生 Contact & Admissions",
+    "subtitle": "每年招收硕士生、博士生、直博生（自动化学院、软件学院、中关村实验室）",
+    "keywords": "contact admissions join email address 招生 联系 邮箱 地址 保研 读博 直博",
+    "url": {{ '/contact/' | relative_url | jsonify }}
+  }
+  {%- for member in site.members -%}
+    {%- assign m_alias = member.aliases | first | default: '' -%}
+    {%- capture m_title -%}{{ member.name }} {{ m_alias }}{%- endcapture -%}
+    {%- assign m_pos = member | member_position -%}
+    {%- capture m_sub -%}{{ m_pos }} · {{ member.affiliation }}{%- endcapture -%}
+    {%- assign m_schools = member | member_schools | join: ' ' -%}
+    {%- assign m_aliases = member.aliases | join: ' ' -%}
+    {%- assign m_bio = member.content | strip_html | normalize_whitespace | truncate: 220, '' -%}
+    {%- capture m_kw -%}{{ m_aliases }} {{ m_schools }} {{ m_bio }}{%- endcapture -%}
+  ,{
+    "type": "成员",
+    "title": {{ m_title | strip | jsonify }},
+    "subtitle": {{ m_sub | strip | jsonify }},
+    "keywords": {{ m_kw | strip | jsonify }},
+    "url": {{ member.url | relative_url | jsonify }}
+  }
+  {%- endfor -%}
+  {%- for project in site.data.projects -%}
+    {%- if project.priority == "S" -%}
+      {%- capture p_sub -%}{{ project.year }} · {{ project.category }}{%- endcapture -%}
+      {%- capture p_kw -%}{{ project.summary }} {{ project.role }}{%- endcapture -%}
+  ,{
+    "type": "项目",
+    "title": {{ project.title | jsonify }},
+    "subtitle": {{ p_sub | jsonify }},
+    "keywords": {{ p_kw | jsonify }},
+    "url": {{ '/projects/' | relative_url | jsonify }}
+  }
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for book in site.data.books -%}
+    {%- capture b_sub -%}{{ book.year }} · {{ book.publisher }}{%- endcapture -%}
+    {%- capture b_kw -%}{{ book.subtitle }} {{ book.authors }} {{ book.description }}{%- endcapture -%}
+  ,{
+    "type": "专著",
+    "title": {{ book.title | jsonify }},
+    "subtitle": {{ b_sub | jsonify }},
+    "keywords": {{ b_kw | strip | jsonify }},
+    "url": {{ '/publish/' | relative_url | jsonify }}
+  }
+  {%- endfor -%}
+  {%- assign pub_list = site.data.citations -%}
+  {%- if pub_list == empty -%}{%- assign pub_list = site.data.publications -%}{%- endif -%}
+  {%- for feat in site.data.featured_publications -%}
+    {%- unless feat.doi -%}
+      {%- capture feat_sub -%}{{ feat.year }} · {{ feat.venue | default: feat.type }}{%- endcapture -%}
+      {%- assign feat_authors = feat.authors | join: ' ' -%}
+      {%- assign feat_tags = feat.tags | join: ' ' -%}
+      {%- capture feat_kw -%}{{ feat.title_en }} {{ feat_authors }} {{ feat_tags }}{%- endcapture -%}
+  ,{
+    "type": "论文",
+    "title": {{ feat.title | jsonify }},
+    "subtitle": {{ feat_sub | jsonify }},
+    "keywords": {{ feat_kw | strip | jsonify }},
+    "url": {{ '/research/' | relative_url | jsonify }}
+  }
+    {%- endunless -%}
+  {%- endfor -%}
+  {%- for pub in pub_list -%}
+    {%- if pub.detail_url -%}
+      {%- assign pub_url = pub.detail_url | relative_url -%}
+    {%- else -%}
+      {%- capture pub_search_url -%}{{ '/research/' | relative_url }}?search={{ pub.title | truncate: 60, '' | uri_escape }}{%- endcapture -%}
+      {%- assign pub_url = pub_search_url -%}
+    {%- endif -%}
+    {%- assign p_venue = pub.venue | default: pub.publisher | default: pub.type -%}
+    {%- capture pub_sub -%}{{ pub.year }} · {{ p_venue }}{%- endcapture -%}
+    {%- assign p_authors = pub.authors | join: ' ' -%}
+    {%- assign p_tags = pub.tags | join: ' ' -%}
+    {%- capture pub_kw -%}{{ p_authors }} {{ p_tags }} {{ pub.doi }}{%- endcapture -%}
+  ,{
+    "type": "论文",
+    "title": {{ pub.title | jsonify }},
+    "subtitle": {{ pub_sub | jsonify }},
+    "keywords": {{ pub_kw | strip | jsonify }},
+    "url": {{ pub_url | jsonify }}
+  }
+  {%- endfor -%}
+]

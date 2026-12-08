@@ -1,6 +1,15 @@
-<form onsubmit="onSiteSearchSubmit(event)">
-  <input type="text" name="query" placeholder="Search site with Google" />
-  <button type="submit" class="button" aria-label="search site">
-    {% include icon.html icon="fa-solid fa-magnifying-glass" %}
-  </button>
-</form>
+<div class="site-search-widget">
+  <form class="site-search-form" onsubmit="onSiteSearchSubmit(event)" autocomplete="off">
+    <input
+      type="search"
+      name="query"
+      placeholder="搜索成员、论文、项目或研究方向..."
+      aria-label="站内搜索"
+      oninput="onSiteSearchInput(this)"
+    />
+    <button type="submit" class="button" aria-label="站内搜索">
+      {% include icon.html icon="fa-solid fa-magnifying-glass" %}
+    </button>
+  </form>
+  <div class="site-search-results" hidden aria-live="polite"></div>
+</div>

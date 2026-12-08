@@ -10,5 +10,5 @@ image: /images/people/王海腾助理研究员.jpg
 aliases:
   - Haiteng Wang
 links:
-  external: https://dblp.org/pid/352/0397.html
+  dblp: https://dblp.org/pid/352/0397.html
 ---

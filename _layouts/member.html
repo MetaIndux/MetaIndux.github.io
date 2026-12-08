@@ -56,7 +56,7 @@ layout: default
     {% for publication in member_publications limit: 5 %}
     <li>
       <strong>{% include publication-link.html publication=publication %}</strong>.
-      <span lang="en">{{ publication.authors | join: ', ' | xml_escape }}. {{ publication.publisher | default: publication.venue | xml_escape }}.</span>
+      <span lang="en">{{ publication.authors | format_authors_for_member: page.name, page.aliases }}. {{ publication.publisher | default: publication.venue | xml_escape }}.</span>
       {{ publication.year }}{% if publication.type == 'Preprint' %} · 预印本 / Preprint{% endif %}
     </li>
     {% endfor %}
@@ -66,6 +66,7 @@ layout: default
 
 {% assign aliases = page.aliases | default: page.name | join: ',' | split: ',' | array_filter %}
 {% capture paper_query %}{% for alias in aliases %}"{{ alias }}" {% endfor %}{% endcapture %}
-<p class="center member-paper-link">
-  <a href="{{ '/research/' | relative_url }}?search={{ paper_query | strip | uri_escape }}">在研究成果页检索 {{ page.name }} 的全部论文</a>
-</p>
+<div class="center member-paper-link">
+  <a class="member-back-team" href="{{ '/team/' | relative_url }}">&larr; 返回团队成员</a>
+  <a href="{{ '/research/' | relative_url }}?search={{ paper_query | strip | uri_escape }}">在研究成果页检索 {{ page.name }} 的全部论文 &rarr;</a>
+</div>

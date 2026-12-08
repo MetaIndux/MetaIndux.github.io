@@ -3,34 +3,44 @@
 
 // colors
 [data-dark="false"] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #0677b8;
+  --primary-hover: #045484;
+  --secondary: #f2f6fb;
+  --surface: #f5f8fc;
+  --surface-border: #dbe5f0;
+  --tag-bg: #eaf3fb;
+  --tag-hover: #d4e7f7;
+  --text: #0f172a;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --background-alt: #f8fafc;
+  --light-gray: #e2e8f0;
+  --gray: #5b6b7f;
+  --dark-gray: #334155;
+  --overlay: rgba(15, 23, 42, 0.08);
 }
 [data-dark="true"] {
-  --primary: #0795d9;
-  --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
-  --overlay: #ffffff10;
+  --primary: #38bdf8;
+  --primary-hover: #7dd3fc;
+  --secondary: #162231;
+  --surface: #162231;
+  --surface-border: #26384d;
+  --tag-bg: #1a2e44;
+  --tag-hover: #24405e;
+  --text: #f1f5f9;
+  --background: #0f1722;
+  --background-alt: #131d2b;
+  --light-gray: #263649;
+  --gray: #94a3b8;
+  --dark-gray: #cbd5e1;
+  --overlay: rgba(0, 0, 0, 0.32);
 }
 
 :root {
-  // font families
-  --title: "Barlow", sans-serif;
-  --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
-  --code: "Roboto Mono", monospace;
+  // font families (Latin + Chinese CJK fallbacks)
+  --title: "Barlow", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --heading: "Barlow", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --body: "Barlow", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --code: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   // font sizes
   --large: 1.2rem;
@@ -42,13 +52,14 @@
   --regular: 400;
   --semi-bold: 500;
   --bold: 600;
+  --extra-bold: 700;
 
   // text line spacing
   --spacing: 2;
   --compact: 1.5;
 
   // effects
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
+  --rounded: 6px;
+  --shadow: 0 2px 12px 0 var(--overlay);
   --transition: 0.2s ease;
 }

@@ -17,7 +17,6 @@ module Jekyll
       return object
     end
 
- 
     def empty_binding
       binding
     end
@@ -66,22 +65,16 @@ module Jekyll
       }
     end
 
-    # from css text, find font family definitions and construct google font url
+    # from css text, find primary Google font family definitions and construct valid css2 url
     def google_fonts(css)
-      names = regex_scan(css, '--\S*:\s*"(.*)",?.*;', false, true).sort.uniq
-      weights = regex_scan(css, '--\S*:\s(\d{3});', false, true).sort.uniq
-      url = "https://fonts.googleapis.com/css2?display=swap&"
-      for name in names do
-        name.sub!" ", "+"
-        url += "&family=#{name}:ital,wght@"
-        for ital in [0, 1] do
-          for weight in weights do
-            url += "#{ital},#{weight};"
-          end
-        end
-        url.delete_suffix!(";")
+      names = regex_scan(css, '--(?:title|heading|body|code):\s*"([^"]+)"', false, true).sort.uniq
+      weights = regex_scan(css, '--\S*:\s*(\d{3});', false, true).sort.uniq
+      families = names.map do |name|
+        encoded_name = name.gsub(" ", "+")
+        axes = [0, 1].flat_map { |ital| weights.map { |weight| "#{ital},#{weight}" } }.join(";")
+        "family=#{encoded_name}:ital,wght@#{axes}"
       end
-      return url
+      "https://fonts.googleapis.com/css2?#{families.join('&')}&display=swap"
     end
   end
 

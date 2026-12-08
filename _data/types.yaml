@@ -54,31 +54,46 @@ mascot:
   icon: fa-solid fa-dog
   description: Mascot
 
-# general
+# general & academic links
 
 link:
   icon: fa-solid fa-globe
-  text: Link
+  text: 网站链接
   tooltip: Link
 
 website:
   icon: fa-solid fa-globe
-  text: Website
+  text: 网站主页
   tooltip: Website
 
 external:
   icon: fa-solid fa-up-right-from-square
-  text: External Link
-  tooltip: External link
+  text: 学术链接
+  tooltip: 学术链接 / External link
 
 home-page:
   icon: fa-solid fa-house-user
-  text: Home Page
-  tooltip: Home page
+  text: 个人主页
+  tooltip: 个人主页 / Home page
+
+dblp:
+  icon: fa-solid fa-database
+  text: DBLP
+  tooltip: DBLP
+
+researchgate:
+  icon: fa-brands fa-researchgate
+  text: ResearchGate
+  tooltip: ResearchGate
+
+news:
+  icon: fa-regular fa-newspaper
+  text: 学术报道
+  tooltip: 学术新闻报道
 
 email:
   icon: fa-solid fa-envelope
-  text: Email
+  text: 学术邮箱
   tooltip: Email
   link: mailto:$VALUE
 
@@ -107,7 +122,7 @@ orcid:
   link: https://orcid.org/$VALUE
 
 google-scholar:
-  icon: fa-brands fa-google
+  icon: fa-brands fa-google-scholar
   text: Google Scholar
   tooltip: Google Scholar
   link: https://scholar.google.com/citations?user=$VALUE

@@ -15,6 +15,7 @@
 {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
 {% assign site_url = '/' | absolute_url %}
 {% assign icon = 'images/icon.png' | absolute_url %}
+{% assign icon_rel = 'images/icon.png' | relative_url %}
 {% assign share = page.image | default: site.header | absolute_url | uri_escape %}
 {% assign published = page.date | date_to_xmlschema %}
 {% assign updated = page.last_modified_at | date_to_xmlschema %}
@@ -22,8 +23,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ fulltitle | xml_escape }}</title>
 <link rel="canonical" href="{{ canonical_url | xml_escape }}">
-<link rel="icon" type="image/png" href="{{ icon }}">
-<link rel="apple-touch-icon" href="{{ icon }}">
+<link rel="icon" type="image/png" href="{{ icon_rel }}">
+<link rel="apple-touch-icon" href="{{ icon_rel }}">
 <meta name="description" content="{{ seo_description | xml_escape }}">
 <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large' | xml_escape }}">
 <meta property="og:title" content="{{ fulltitle | xml_escape }}">

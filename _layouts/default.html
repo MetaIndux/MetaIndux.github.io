@@ -2,10 +2,14 @@
 <html lang="{{ page.lang | default: site.lang | default: 'zh-CN' }}" data-dark="false">
   {% include head.html %}
   <body{% if page.url == "/" %} class="home-page"{% endif %}>
+    <a class="skip-link" href="#main-content">跳至主要内容 / Skip to content</a>
     {% include header.html %}
-    <main>
+    <main id="main-content">
       {% include content.html content=content %}
     </main>
+    <button type="button" class="back-to-top" aria-label="返回页面顶部" title="返回顶部">
+      {% include icon.html icon="fa-solid fa-arrow-up" %}
+    </button>
     {% include footer.html %}
   </body>
 </html>
